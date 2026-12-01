@@ -15,6 +15,32 @@ const input = document.getElementById("question");
 const messages = document.getElementById("messages");
 let pageUrl = "";
 
+// ------------------------------------------
+// Safe markdown rendering. Model output can contain HTML (e.g. repeated from a malicious
+// webpage), so it is sanitised before it touches innerHTML. Only markdown-produced tags are
+// allowed: no <img> (remote-image beacons), <form>, <script>, inline styles or event handlers.
+// DOMPurify is bundled locally (extension/vendor/purify.min.js): MV3 forbids remote scripts.
+// ------------------------------------------
+if (typeof DOMPurify === "undefined") {
+    throw new Error("Helium: add <script src=\"vendor/purify.min.js\"></script> to popup.html before popup.js");
+}
+const SANITIZE_CONFIG = {
+    ALLOWED_TAGS: ["p", "br", "hr", "strong", "em", "del", "ul", "ol", "li", "code", "pre",
+        "blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "a",
+        "table", "thead", "tbody", "tr", "th", "td"],
+    ALLOWED_ATTR: ["href", "title"],
+    ALLOW_DATA_ATTR: false
+};
+DOMPurify.addHook("afterSanitizeAttributes", (node) => {
+    if (node.tagName === "A") {
+        node.setAttribute("target", "_blank");
+        node.setAttribute("rel", "noopener noreferrer");
+    }
+});
+function renderMarkdown(markdown) {
+    return DOMPurify.sanitize(marked.parse(markdown), SANITIZE_CONFIG);
+}
+
 // ==========================================
 // 1. UTILITIES & BROWSER OPERATIONS 
 //These functions interact with the Chrome browser. They don't generate AI responses or communicate with FastAPI.
@@ -37,8 +63,8 @@ function getPageKey(url) {
 }
 
 // Extract content ( title, headings, image descriptions and body text.) from the active webpage
-async function extractPageContent() {
-    const tab = await getActiveTab();
+async function extractPageContent(tab = null) {
+    tab = tab || await getActiveTab();
     if (!tab || !tab.id) {
         throw new Error("No active webpage found.");
     }
@@ -82,6 +108,57 @@ ${bodyText}
     });
 
     return result.result || "";
+}
+
+// Lines of a retrieved chunk that are safe to search for on the live page.
+// window.find() cannot match across block elements, so we try single lines (first 80 chars).
+function buildSearchSnippets(chunkText) {
+    return chunkText
+        .split("\n")
+        .map(line => line.trim())
+        .filter(line => line.length >= 25)
+        .filter(line => !/^(Page Title:|Description:|Headings:|Image Descriptions:|Page Content:)/.test(line))
+        .sort((a, b) => b.length - a.length)
+        .slice(0, 5)
+        .map(line => line.slice(0, 80));
+}
+
+// Find the first candidate snippet on the live page, scroll to it and highlight it.
+// Uses the CSS Custom Highlight API, so the page's DOM is not modified. Returns true if found.
+async function highlightOnPage(snippets) {
+    const tab = await getActiveTab();
+    if (!tab || !tab.id) return false;
+
+    // insertCSS (unlike a <style> tag) is not blocked by the page's own CSP
+    await chrome.scripting.insertCSS({
+        target: { tabId: tab.id },
+        css: "::highlight(helium-source) { background-color: #ffe066; color: #000; }"
+    });
+
+    const [result] = await chrome.scripting.executeScript({
+        target: { tabId: tab.id },
+        args: [snippets],
+        func: (candidates) => {
+            const selection = window.getSelection();
+            if ("highlights" in CSS) CSS.highlights.delete("helium-source");
+            selection.removeAllRanges();
+            for (const text of candidates) {
+                // window.find: select first match (wraps around) and scroll it into view
+                if (!window.find(text, false, false, true, false, false, false)) continue;
+                const range = selection.getRangeAt(0).cloneRange();
+                if ("highlights" in CSS) {
+                    selection.removeAllRanges();
+                    CSS.highlights.set("helium-source", new Highlight(range));
+                }
+                const node = range.startContainer;
+                const el = node.nodeType === 1 ? node : node.parentElement;
+                if (el) el.scrollIntoView({ block: "center", behavior: "smooth" });
+                return true;
+            }
+            return false;
+        }
+    });
+    return Boolean(result && result.result);
 }
 
 // Check whether the user has approved a webpage
@@ -153,7 +230,10 @@ async function askBackend(question, pageContent, apiKey) {
             `Error ${response.status}: ${data.detail || "Request failed."}`
         );
     }
-    return data.answer || "No answer received.";
+    return {
+        answer: data.answer || "No answer received.",
+        sources: data.sources || []
+    };
 }
 
 
@@ -173,7 +253,7 @@ async function loadConversation() {
                 div.textContent = message.content;
             } else {
                 div.className = "answer";
-                div.innerHTML = marked.parse(message.content);
+                div.innerHTML = renderMarkdown(message.content);
             }
             messages.appendChild(div);
         });
@@ -212,6 +292,39 @@ function showScreen(screenId) {
     document.getElementById(screenId).style.display = "block";
 }
 
+// Show the retrieved passages as numbered chips; clicking one highlights it on the page.
+const highlightStats = { found: 0, missed: 0 };
+function renderSources(container, sources) {
+    if (!sources || !sources.length) return;
+    const bar = document.createElement("div");
+    bar.className = "sources";
+    const label = document.createElement("span");
+    label.className = "sources-label";
+    label.textContent = "Sources:";
+    bar.appendChild(label);
+
+    sources.forEach(source => {
+        const chip = document.createElement("button");
+        chip.className = "source-chip";
+        chip.textContent = source.id;
+        chip.title = source.text.replace(/\s+/g, " ").slice(0, 200); // textContent/title only: never innerHTML
+        chip.addEventListener("click", async () => {
+            let found = false;
+            try {
+                found = await highlightOnPage(buildSearchSnippets(source.text));
+            } catch (error) {
+                console.error("Helium: highlight failed", error);
+            }
+            highlightStats[found ? "found" : "missed"]++;
+            chip.classList.toggle("not-found", !found);
+            if (!found) chip.title = "Couldn't locate this passage on the page (it may have changed).";
+            console.info(`Helium highlight: ${highlightStats.found} found / ${highlightStats.missed} missed`);
+        });
+        bar.appendChild(chip);
+    });
+    container.appendChild(bar);
+}
+
 async function askQuestion() {
     // 2 Read the user's question. --> Retrieve the Gemini API key. --> Display the question in the chat. --> Extract webpage content. --> Call askBackend() --> Display the returned answer with the typing animation.
     const question = input.value.trim();
@@ -220,6 +333,20 @@ async function askQuestion() {
     const { geminiApiKey } = await chrome.storage.local.get("geminiApiKey");
     if (!geminiApiKey) {
         alert("Please connect your Gemini API key first.");
+        return;
+    }
+
+    // FIX: re-read the active tab NOW. pageUrl was set when the popup opened, but the content is
+    // extracted from the active tab at ask time, so the URL, the chat key and the content
+    // could belong to different pages.
+    const tab = await getActiveTab();
+    if (!tab || !tab.id || !tab.url) {
+        alert("No active webpage found.");
+        return;
+    }
+    pageUrl = tab.url;
+    if (!(await hasPagePermission(pageUrl))) {
+        showScreen("onboarding");
         return;
     }
 
@@ -239,10 +366,10 @@ async function askQuestion() {
         typingIndicator.style.display = "flex";
 
         // 1. Extract content from the current webpage
-        const pageContent = await extractPageContent();
+        const pageContent = await extractPageContent(tab);
 
         // 2. Send question to FastAPI
-        const answer = await askBackend(
+        const { answer, sources } = await askBackend(
             question,
             pageContent,
             geminiApiKey
@@ -250,15 +377,16 @@ async function askQuestion() {
         // 3. Display answer with typing animation
         let i = 0;
         const typingSpeed = 15;
+        // At most ~150 re-renders per answer: every tick re-parses + sanitises the markdown.
+        const step = Math.max(1, Math.ceil(answer.length / 150));
 
         await new Promise(resolve => {
             function typeAnswer() {
                 if (i < answer.length) {
-                    answerElement.innerHTML = marked.parse(
-                        answer.substring(0, i + 1)
+                    i = Math.min(i + step, answer.length);
+                    answerElement.innerHTML = renderMarkdown(
+                        answer.substring(0, i)
                     );
-
-                    i++;
 
                     answerElement.scrollIntoView({
                         behavior: "auto",
@@ -272,6 +400,9 @@ async function askQuestion() {
             }
             typeAnswer();
         });
+
+        // 4. Show the passages this answer was based on
+        renderSources(answerElement, sources);
 
     } catch (error) {
         answerElement.textContent = error.message;

@@ -507,3 +507,34 @@ button:focus-visible {
         opacity: 1;
     }
 }
+/* Sources (retrieved passages) under an answer */
+.answer .sources {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-size: 11px;
+    color: #8f8a99;
+}
+
+.source-chip {
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    border-radius: 50%;
+    background: #1C1B22;
+    border: 1px solid #383541;
+    color: #C5A3FF;
+    font-size: 11px;
+    line-height: 1;
+}
+
+.source-chip:hover {
+    border-color: #C47A58;
+    background: #292832;
+}
+
+.source-chip.not-found {
+    opacity: 0.45;
+    text-decoration: line-through;
+}

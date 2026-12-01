@@ -1,0 +1,268 @@
+page 4- The Upanishads (/ʊˈpʌnɪʃʌdz/;[1] Sanskrit: उपनिषद्, IAST: Upaniṣad, pronounced [ˈupɐniʂɐd]) are Sanskrit texts of the late Vedic and post-Vedic periods that "document the transition from the archaic ritualism of the Veda into new religious ideas and institutions"[2] and the emergence of the central religious concepts of Hinduism.[2][note 1] They are the most recent addition to the Vedas, the oldest scriptures of Hinduism, and deal with meditation, philosophy, consciousness, and ontological knowledge. Earlier parts of the Vedas dealt with mantras, benedictions, rituals, ceremonies, and sacrifices.[3][4][5]
+
+While among the most important literature in the history of Indian religions and culture, the Upanishads document a wide variety of "rites, incantations, and esoteric knowledge"[6] departing from Vedic ritualism and interpreted in various ways in the later commentarial traditions. The Upanishads are widely known, and their diverse ideas, interpreted in various ways, informed later traditions of Hinduism.[note 1] The central concern of all Upanishads is to discover the relations between ritual, cosmic realities (including gods), and the human body/person,[7] postulating Ātman and Brahman as the "summit of the hierarchically arranged and interconnected universe",[8][9][10] but various ideas about the relation between Atman and Brahman can be found.[10][note 2]
+
+108 Upanishads are known, of which the first dozen or so are the oldest and most important and are referred to as the principal or main (mukhya) Upanishads.[11][12] The mukhya Upanishads are found mostly in the concluding part of the Brahmanas and Aranyakas[13] and were, for centuries, memorized by each generation and passed down orally. The mukhya Upanishads predate the Common Era, but there is no scholarly consensus on their date, or even on which ones are pre- or post-Buddhist. The Brihadaranyaka is seen as particularly ancient by modern scholars.[14][15][16.1] Of the remainder, 95 Upanishads are part of the Muktikā canon, composed from about the last centuries of 1st-millennium BCE through about 15th-century CE.[17][18] New Upanishads, beyond the 108 in the Muktika canon, continued to be composed through the early modern and modern era,[19] though often dealing with subjects that are unconnected to the Vedas.[20] The mukhya Upanishads, along with the Bhagavad Gita and the Brahmasutra (known collectively as the Prasthanatrayi),[21] are interpreted in divergent ways in the several later schools of Vedanta.[10][note 3][22]
+
+Translations of the Upanishads in the early 19th century started to attract attention from a Western audience. German philosopher Arthur Schopenhauer was deeply impressed by the Upanishads and called them "the most profitable and elevating reading which ... is possible in the world."[23] Modern era Indologists have discussed the similarities between the fundamental concepts in the Upanishads and the works of major Western philosophers.[24][25][26]
+
+Etymology
+The Sanskrit term Upaniṣad originally meant “connection” or “equivalence",[27] but came to be understood as "sitting near a teacher,"[27] from upa "by" and ni-ṣad "sit down",[28] "sitting down near", referring to the student sitting down near the teacher while receiving spiritual knowledge (Gurumukh).[29] Other dictionary meanings include "esoteric doctrine" and "secret doctrine". Monier-Williams's Sanskrit Dictionary notes – "According to native authorities, Upanishad means setting to rest ignorance by revealing the knowledge of the supreme spirit."[30]
+
+Adi Shankaracharya explains in his commentary on the Kaṭha and Brihadaranyaka Upanishad that the word means Ātmavidyā, that is, "knowledge of the self", or Brahmavidyā "knowledge of Brahman". The word appears in the verses of many Upanishads, such as the fourth verse of the 13th volume in the first chapter of the Chandogya Upanishad. Max Müller as well as Paul Deussen translate the word Upanishad in these verses as "secret doctrine",[31][32] Robert Hume translates it as "mystic meaning",[33] while Patrick Olivelle translates it as "hidden connections".[34]
+
+Development
+Authorship
+The authorship of most Upanishads is unknown. Sarvapalli Radhakrishnan states, "almost all the early literature of India was anonymous, we do not know the names of the authors of the Upanishads".[35] The ancient Upanishads are embedded in the Vedas, the oldest of Hinduism's religious scriptures, which some traditionally consider to be apauruṣeya, which means "not of a man, superhuman"[36] and "impersonal, authorless".[37][38][39] The Vedic texts assert that they were skillfully created by Rishis (sages), after inspired creativity, just as a carpenter builds a chariot.[40]
+
+The various philosophical theories in the early Upanishads have been attributed to famous sages such as Yajnavalkya, Uddalaka Aruni, Shvetaketu, Shandilya, Aitareya, Balaki, Pippalada, and Sanatkumara.[35][41] Women, such as Maitreyi and Gargi, participate in the dialogues and are also credited in the early Upanishads.[42] There are some exceptions to the anonymous tradition of the Upanishads. The Shvetashvatara Upanishad, for example, includes closing credits to sage Shvetashvatara, and he is considered the author of the Upanishad.[43]
+
+Many scholars believe that early Upanishads were interpolated[44] and expanded over time. There are differences within manuscripts of the same Upanishad discovered in different parts of South Asia, differences in non-Sanskrit version of the texts that have survived, and differences within each text in terms of meter,[45] style, grammar and structure.[46][47] The existing texts are believed to be the work of many authors.[48][49]
+
+Chronology
+Scholars are uncertain about when the Upanishads were composed.[50] The earliest Upanishadic manuscripts ever located are dated between 11th-13th centuries CE.[51][52] Another way scholars determine the date of ancient writings is to find them referenced in other ancient writings; Baudhayana Dharmasutraand the Mahabharata contain the earliest references to specifically named Upanishads, but the oldest surviving fragments of manuscripts for these are 18th century CE and 2nd century CE respectively.
+
+Thus, academics must use inferences to determine the content and ordering of the Upanishads during their formative years; the chronology of the early Upanishads is difficult to resolve, states philosopher and Sanskritist Stephen Phillips,[11] because all opinions rest on scanty evidence and analysis of linguistic archaism, style and repetitions across texts, are driven by presumptions about likely evolution of ideas, and assumptions about which Indian philosophies may have influenced each other.
+
+Precise dates are impossible, and most scholars give only broad ranges encompassing various centuries. Gavin Flood states that "the Upanisads are not a homogeneous group of texts. Even the older texts were composed over a wide expanse of time from about 600 to 300 BCE."[53] Stephen Phillips places the early or "principal" Upanishads in the 800 to 300 BCE range.[11]
+
+In one case, Indologist Patrick Olivelle, a Sanskrit philologist and indologist, places all early Upanishads between the middle-5th and 2nd century BCE.[54.1] However, Olivelle says that "in spite of claims made by some, in reality, any dating of these documents [early Upanishads] that attempts a precision closer than a few centuries is as stable as a house of cards".[14]
+
+The earliest or pincipal upanishads are desribed as follows:
+
+Most scholars agree that the Brihadaranyaka and the Chandogya are the two earliest Upanishads.[50][14] They are composite texts, containing some layers that are younger than others. Olivelle places their composition between 8th to 5th centuries BCE.[14] Alexander Wynne puts forward 6th-5th centuries BCE for the earliest Upanishads.[55] S. N. Dāsgupta, A. A. Macdonell, Max Müller, Winternitz, Jacobi and other scholars likewise place the oldest Upaniṣads in 6th-5th centuries BCE.[56] Indologist Johannes Bronkhorst argues the oldest of the Upanishads, such as the Brihadaranyaka and Chandogya, were likely completed at a date closer to Katyayana, Pāṇini, or even Patañjali the grammarian, around 2nd Century BCE.[16.1] Bronkhorst's reasoning includes an analysis of unfounded assumptions on the part of others in the field and the Upanishads' seeming awareness of later Sanskrit scholarship and grammar, which, if true, makes early dating problematic.[16.2] Thus, there is ongoing scholarly debate about whether these texts are pre-Buddhism and Jainism, contemporary with Buddhism and Jainism, or post-Buddhism and Jainism.[57][58]
+Olivelle argues the three other early Upanishads—Taittiriya, Aitareya, and Kausitaki come next and might be assigned to the 6th to 5th centuries BCE,[59] but Bronkhorst argues the recension could be as late as 2nd century BCE.[16.1]
+The Kena Upanishad is probably followed by probably the Katha, Isa, Svetasvatara, and Mundaka. All these Upanishads were composed probably in the 3rd to 1st century BCE.[54] According to Olivelle: "All exhibit strong theistic tendencies and are probably the earliest literary products of the theistic tradition, whose later literature includes the Bhagavad Gita and the Puranas."[60]
+The two late prose Upanishads, the Prasna and the Mandukya, cannot be much older than the 1st century CE.[50][14]
+The later Upanishads, numbering about 95, also called minor Upanishads, are dated from the late 1st-millennium BCE to mid 2nd-millennium CE.[17] Gavin Flood dates many of the twenty Yoga Upanishads to be probably from the 100 BCE to 300 CE period.[18] Patrick Olivelle and other scholars date seven of the twenty Sannyasa Upanishads to likely have been complete sometime between the last centuries of the 1st-millennium BCE to 300 CE.[17] About half of the Sannyasa Upanishads were likely composed in 14th- to 15th-century CE.[17]
+
+Geography
+
+Geography of the Late Vedic Period
+The general area of the composition of the early Upanishads is considered as northern India. The region is bounded on the west by the upper Indus valley, on the east by lower Ganges region, on the north by the Himalayan foothills, and on the south by the Vindhya mountain range.[14] Scholars are reasonably sure that the early Upanishads were produced at the geographical center of ancient Brahmanism, Kuru-Panchala, and Kosala-Videha, a "frontier region" of Brahmanism, together with the areas immediately to the south and west of these.[61] This region covers modern Bihar, Nepal, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Haryana, eastern Rajasthan, and northern Madhya Pradesh.[14]
+
+While significant attempts have been made recently to identify the exact locations of the individual Upanishads, the results are tentative. Witzel identifies the center of activity in the Brihadaranyaka Upanishad as the area of Videha, whose king, Janaka, features prominently in the Upanishad.[62] The Chandogya Upanishad was probably composed in a more western than eastern location in the Indian subcontinent, possibly somewhere in the western region of the Kuru-Panchala country.[63]
+
+Compared to the Principal Upanishads, the new Upanishads recorded in the Muktikā belong to an entirely different region, probably southern India, and are considerably relatively recent.[64] In the fourth chapter of the Kaushitaki Upanishad, a location named Kashi (modern Varanasi) is mentioned.[14]
+
+Classification
+Muktika canon: major and minor Upanishads
+There are more than 200 known Upanishads, one of which, the Muktikā Upanishad, predates 1656 CE[65] and contains a list of 108 canonical Upanishads,[66] including itself as the last. These are further divided into Upanishads associated with Shaktism (goddess Shakti), Sannyasa (renunciation, monastic life), Shaivism (god Shiva), Vaishnavism (god Vishnu), Yoga, and Sāmānya (general, sometimes referred to as Samanya-Vedanta).[67][68]
+
+Some of the Upanishads are categorized as "sectarian" since they present their ideas through a particular god or goddess of a specific Hindu tradition such as Vishnu, Shiva, Shakti, or a combination of these such as the Skanda Upanishad. These traditions sought to link their texts as Vedic, by asserting their texts to be an Upanishad, thereby a Śruti.[69] Most of these sectarian Upanishads, for example the Rudrahridaya Upanishad and the Mahanarayana Upanishad, assert that all the Hindu gods and goddesses are the same, all an aspect and manifestation of Brahman, the Vedic concept for metaphysical ultimate reality before and after the creation of the Universe.[70][71]
+
+Principal Upanishads
+Main article: Principal Upanishads
+The Principal Upanishads, also known as the Mukhya Upanishads, can be grouped into periods. Of the early periods are the Brihadaranyaka and the Chandogya, the oldest.[72][note 4]
+
+
+A page of Isha Upanishad manuscript
+The Aitareya, Kauṣītaki and Taittirīya Upanishads may date to as early as the mid-1st millennium BCE, while the remnant date from between roughly the 4th to 1st centuries BCE, roughly contemporary with the earliest portions of the Sanskrit epics. One chronology assumes that the Aitareya, Taittiriya, Kausitaki, Mundaka, Prasna, and Katha Upanishads has Buddha's influence, and is consequently placed after the 5th century BCE, while another proposal questions this assumption and dates it independent of Buddha's date of birth. The Kena, Mandukya, and Isa Upanishads are typically placed after these Principal Upanishads, but other scholars date these differently.[15] Not much is known about the authors except for those, like Yajnavalkayva and Uddalaka, mentioned in the texts.[13] A few women discussants, such as Gargi and Maitreyi, the wife of Yajnavalkayva,[74] also feature occasionally.
+
+Each of the principal Upanishads can be associated with one of the schools of exegesis of the four Vedas (shakhas).[75] Many Shakhas are said to have existed, of which only a few remain. The new Upanishads often have little relation to the Vedic corpus and have not been cited or commented upon by any great Vedanta philosopher: their language differs from that of the classic Upanishads, being less subtle and more formalized. As a result, they are not difficult to comprehend for the modern reader.[76]
+
+Veda-Shakha-Upanishad association
+Veda	Recension	Shakha	Principal Upanishad
+Rig Veda	Only one recension	Shakala	Aitareya
+Sama Veda	Only one recension	Kauthuma	Chāndogya
+Jaiminiya	Kena
+Ranayaniya	
+Yajur Veda	Krishna Yajur Veda	Katha	Kaṭha
+Taittiriya	Taittirīya
+Maitrayani	
+Hiranyakeshi (Kapishthala)	
+Kathaka	
+Shukla Yajur Veda	Vajasaneyi Madhyandina	Isha and Bṛhadāraṇyaka
+Kanva Shakha	
+Atharva Veda	Two recensions	Shaunaka	Māṇḍūkya and Muṇḍaka
+Paippalada	Prashna Upanishad
+New Upanishads
+There is no fixed list of the Upanishads beyond the Muktika anthology of 108 Upanishads as newer Upanishads have continued to be discovered and composed.[77] In 1908, for example, four previously unknown Upanishads were discovered in newly found manuscripts, and these were named Bashkala, Chhagaleya, Arsheya, and Saunaka, by Friedrich Schrader,[78] who attributed them to the first prose period of the Upanishads.[79] The text of three of them, namely the Chhagaleya, Arsheya, and Saunaka, were incomplete and inconsistent, likely poorly maintained or corrupted.[79]
+
+Ancient Upanishads have long enjoyed a revered position in Hindu traditions, and authors of numerous sectarian texts have tried to benefit from this reputation by naming their texts as Upanishads.[80] These "new Upanishads" number in the hundreds, cover diverse range of topics from physiology[81] to renunciation[82] to sectarian theories.[80] They were composed between the last centuries of the 1st millennium BCE through the early modern era (~1600 CE).[80][82] While over two dozen of the minor Upanishads are dated to pre-3rd century CE,[17][18] many of these new texts under the title of "Upanishads" originated in the first half of the 2nd millennium CE,[80] they are not Vedic texts, and some do not deal with themes found in the Vedic Upanishads.[20]
+
+The main Shakta Upanishads, for example, mostly discuss doctrinal and interpretative differences between the two principal sects of a major Tantric form of Shaktism called Shri Vidya upasana. The many extant lists of authentic Shakta Upaniṣads vary, reflecting the sect of their compilers, so that they yield no evidence of their "location" in Tantric tradition, impeding correct interpretation. The Tantra content of these texts also weaken its identity as an Upaniṣad for non-Tantrikas. Sectarian texts such as these do not enjoy status as shruti and thus the authority of the new Upanishads as scripture is not accepted in Hinduism.[83]
+
+Association with Vedas
+All Upanishads are associated with one of the four Vedas—Rigveda, Samaveda, Yajurveda (there are two primary versions or Samhitas of the Yajurveda: Shukla Yajurveda, Krishna Yajurveda), and Atharvaveda.[84] During the modern era, the ancient Upanishads that were embedded texts in the Vedas, were detached from the Brahmana and Aranyaka layers of Vedic text, compiled into separate texts and these were then gathered into anthologies of the Upanishads.[80] These lists associated each Upanishad with one of the four Vedas. Many such lists exist but they are inconsistent across India in terms of which Upanishads are included and how the newer Upanishads are assigned to the ancient Vedas. In south India, the collected list based on Muktika Upanishad,[note 5] and published in Telugu language, became the most common by the 19th-century and this is a list of 108 Upanishads.[80][85] In north India, a list of 52 Upanishads has been most common.[80]
+
+The Muktikā Upanishad's list of 108 Upanishads groups the first 13 as mukhya,[86][note 6] 21 as Sāmānya Vedānta, 18 as Sannyāsa,[90] 14 as Vaishnava, 14 as Shaiva, 8 as Shakta, and 20 as Yoga.[91] The 108 Upanishads as recorded in the Muktikā are shown in the table below.[84] The mukhya Upanishads are the most important and highlighted.[88]
+
+Veda-Upanishad association
+Veda	Number[84]	Mukhya[86]	Sāmānya	Sannyāsa[90]	Śākta[92]	Vaiṣṇava[93]	Śaiva[94]	Yoga[91]
+Ṛigveda	10	Aitareya	Ātmabodha, Mudgala	Nirvāṇa	Tripura, Saubhāgya-lakshmi, Bahvṛca	-	Akṣamālika	Nādabindu
+Sāmaveda	16	Chāndogya, Kena	Vajrasūchi, Maha, Sāvitrī	Āruṇi, Maitreya, Brhat-Sannyāsa, Kuṇḍika (Laghu-Sannyāsa)	-	Vāsudeva, Avyakta	Rudrākṣa, Jābāli	Yogachūḍāmaṇi, Darśana
+Kṛṣṇa Yajurveda	32	Taittiriya, Katha	Sarvasāra, Śukarahasya, Skanda, Garbha, Śārīraka, Ekākṣara, Akṣi	Brahma, (Laghu, Brhad) Avadhūta, Kaṭhasruti	Sarasvatī-rahasya	Nārāyaṇa, Kali-Saṇṭāraṇa, Mahānārāyaṇa (Tripād vibhuti),	Kaivalya, Kālāgnirudra, Dakṣiṇāmūrti, Rudrahṛdaya, Pañcabrahma	Amṛtabindu, Tejobindu, Amṛtanāda, Kṣurika, Dhyānabindu, Brahmavidyā, Yogatattva, Yogaśikhā, Yogakuṇḍalini, Varāha
+Śukla Yajurveda	19	Īśa,
+Bṛhadāraṇyaka
+
+Subala, Mantrika, Niralamba, Paingala, Adhyatma, Muktikā	Jābāla, Bhikṣuka, Turīyātītavadhuta, Yājñavalkya, Śāṭyāyaniya	-	Tārasāra	-	Advayatāraka, Haṃsa, Triśikhi, Maṇḍalabrāhmaṇa
+Atharvaveda	31	Muṇḍaka, Māṇḍūkya, Praśna	Ātmā, Sūrya, Prāṇāgnihotra[95]	Āśrama, Nārada-parivrājaka, Paramahamsa, Paramahaṃsa parivrājaka, Parabrahma	Sītā, Devī, Tripurātapini, Bhāvana	Nṛsiṃhatāpanī, Rāmarahasya, Rāmatāpaṇi, Gopālatāpani, Kṛṣṇa, Hayagrīva, Dattātreya, Gāruḍa	Atharvasiras,[96] Atharvaśikha, Bṛhajjābāla, Śarabha, Bhasma, Gaṇapati	Śāṇḍilya, Pāśupata, Mahāvākya
+Total Upaniṣads	108	13[note 6]	21	18	8	14	14	20
+Philosophy
+See also: Vedanta
+
+Impact of a drop of water, a common analogy for Brahman and the Ātman
+The central concern of all Upanishads is to discover the relations between ritual, cosmic realities (including gods), and the human body/person,[7] postulating Ātman and Brahman as the "summit of the hierarchically arranged and interconnected universe,"[8][9][10] but various ideas about the relation between Atman and Brahman can be found.[10][note 2]
+
+The Upanishads reflect a pluralism of worldviews. While some Upanishads have been deemed 'monistic', others, including the Katha Upanishad, are dualistic.[97] The Maitri is one of the Upanishads that inclines more toward dualism, thus grounding classical Samkhya and Yoga schools of Hinduism, in contrast to the non-dualistic Upanishads at the foundation of its Vedanta school.[98] They contain a plurality of ideas.[99][note 2]
+
+The Upanishads include sections on philosophical theories that have been at the foundation of Indian traditions. For example, the Chandogya Upanishad includes one of the earliest known declarations of Ahimsa (non-violence) as an ethical precept.[100][101] Discussion of other ethical premises such as Damah (temperance, self-restraint), Satya (truthfulness), Dāna (charity), Ārjava (non-hypocrisy), Daya (compassion), and others are found in the oldest Upanishads and many later Upanishads.[102][103] Similarly, the Karma doctrine is presented in the Brihadaranyaka Upanishad, which is the oldest Upanishad.[104]
+
+Development of thought
+Part of a series on
+Hindu philosophy
+
+Orthodox
+Heterodox
+Sub-schools
+Acharyas (teachers)
+Major texts
+HinduismOther Indian philosophies
+vte
+While the hymns of the Vedas emphasize rituals and the Brahmanas serve as a liturgical manual for those Vedic rituals, the spirit of the Upanishads is inherently opposed to ritual.[105] The older Upanishads launch attacks of increasing intensity on the ritual. Anyone who worships a divinity other than the self is called a domestic animal of the gods in the Brihadaranyaka Upanishad. The Chāndogya Upanishad parodies those who indulge in the acts of sacrifice by comparing them with a procession of dogs chanting Om! Let's eat. Om! Let's drink.[105]
+
+The Kaushitaki Upanishad asserts that "external rituals such as Agnihotram offered in the morning and in the evening, must be replaced with inner Agnihotram, the ritual of introspection", and that "not rituals, but knowledge should be one's pursuit".[106] The Mundaka Upanishad declares how man has been called upon, promised benefits for, scared unto and misled into performing sacrifices, oblations and pious works.[107] Mundaka thereafter asserts this is foolish and frail, by those who encourage it and those who follow it, because it makes no difference to man's current life and after-life, it is like blind men leading the blind, it is a mark of conceit and vain knowledge, ignorant inertia like that of children, a futile useless practice.[107][108] The Maitri Upanishad states,[109]
+
+The performance of all the sacrifices, described in the Maitrayana-Brahmana, is to lead up in the end to a knowledge of Brahman, to prepare a man for meditation. Therefore, let such man, after he has laid those fires,[110] meditate on the Self, to become complete and perfect. But who is to be meditated on?
+
+— Maitri Upanishad[111][112]
+The opposition to the ritual is not explicit in the oldest Upanishads. On occasions, the Upanishads extend the task of the Aranyakas by making the ritual allegorical and giving it a philosophical meaning. For example, the Brihadaranyaka interprets the practice of horse-sacrifice or ashvamedha allegorically. It states that the over-lordship of the earth may be acquired by sacrificing a horse. It then goes on to say that spiritual autonomy can only be achieved by renouncing the universe which is conceived in the image of a horse.[105]
+
+In similar fashion, Vedic gods such as the Agni, Aditya, Indra, Rudra, Visnu, Brahma, and others become equated in the Upanishads to the supreme, immortal, and incorporeal Brahman-Atman of the Upanishads, god becomes synonymous with self, and is declared to be everywhere, inmost being of each human being and within every living creature.[113][114][115] The one reality or ekam sat of the Vedas becomes the ekam eva advitiyam or "the one and only and sans a second" in the Upanishads.[105] Brahman-Atman and self-realization develops, in the Upanishad, as the means to moksha (liberation; freedom in this life or after-life).[115][116][117]
+
+According to Jayatilleke, the thinkers of Upanishadic texts can be grouped into two categories.[118] One group, which includes early Upanishads along with some middle and late Upanishads, were composed by metaphysicians who used rational arguments and empirical experience to formulate their speculations and philosophical premises. The second group includes many middle and later Upanishads, where their authors professed theories based on yoga and personal experiences.[118] Yoga philosophy and practice, adds Jayatilleke, is "not entirely absent in the Early Upanishads".[118]
+
+The development of thought in these Upanishadic theories contrasted with Buddhism, since the Upanishadic inquiry fails to find an empirical correlate of the assumed Atman, but nevertheless assumes its existence,[119] "[reifying] consciousness as an eternal self."[120] The Buddhist inquiry "is satisfied with the empirical investigation which shows that no such Atman exists because there is no evidence," states Jayatilleke.[119]
+
+Atman and Brahman
+Main articles: Ātman (Hinduism) and Brahman
+The Upanishads postulate Ātman and Brahman as the "summit of the hierarchically arranged and interconnected universe."[8][9][10] Both have multiple meanings,[121] and various ideas about the relation between Atman and Brahman can be found.[10][note 2]
+
+Atman has "a wide range of lexical meanings, including ‘breath’, ‘spirit’, and ‘body’."[122] In the Upanishads it refers to the body, but also to the essence of the concrete physical human body,[8] "an essence, a life-force, consciousness, or ultimate reality."[122] The Chāndogya Upaniṣad (6.1-16) "offers an organic understanding of ātman, characterizing the self in terms of the life force that animates all living beings," while the Bṛhadāraṇyaka Upaniṣad "characterizes ātman more in terms of consciousness than as a life-giving essence."[122]
+
+Brahman may refer to a "formulation of truth," but also to "the ultimate and basic essence of the cosmos," standing at the "summit of the hierarchical scheme, or at the bottom as the ultimate foundation of all things."[121] Brahman is "beyond the reach of human perception and thought."[123] Atman likewise has multiple meanings, one of them being 'self', the inner essence of a human body/person.[124][125][note 7]
+
+Various ideas about the relation between Atman and Brahman can be found.[10][note 2] Two distinct, somewhat divergent themes stand out. Older upanishads state that Atman is part of Brahman but not identical, while younger Upanishads state that Brahman (Highest Reality, Universal Principle, Being-Consciousness-Bliss) is identical with Atman.[126][127] The Brahmasutra by Badarayana (c. 100 BCE) synthesized and unified these somewhat conflicting theories. According to Nakamura, the Brahmasutras see Atman and Brahman as both different and not-different, a point of view which came to be called bhedabheda in later times.[128] According to Koller, the Brahmasutras state that Atman and Brahman are different in some respects particularly during the state of ignorance, but at the deepest level and in the state of self-realization, Atman and Brahman are identical, non-different.[126] This ancient debate flowered into various dual, non-dual theories in Hinduism.
+
+Reality and Maya
+Main article: Maya (illusion)
+Two different types of the non-dual Brahman-Atman are presented in the Upanishads, according to Mahadevan. The one in which the non-dual Brahman-Atman is the all-inclusive ground of the universe and another in which empirical, changing reality is an appearance (Maya).[129]
+
+The Upanishads describe the universe, and the human experience, as an interplay of Purusha (the eternal, unchanging principles, consciousness) and Prakṛti (the temporary, changing material world, nature).[130] The former manifests itself as Ātman (soul, self), and the latter as Māyā. The Upanishads refer to the knowledge of Atman as "true knowledge" (Vidya), and the knowledge of Maya as "not true knowledge" (Avidya, Nescience, lack of awareness, lack of true knowledge).[131]
+
+Hendrick Vroom explains, "the term Maya [in the Upanishads] has been translated as 'illusion,' but then it does not concern normal illusion. Here 'illusion' does not mean that the world is not real and simply a figment of the human imagination. Maya means that the world is not as it seems; the world that one experiences is misleading as far as its true nature is concerned."[132] According to Wendy Doniger, "to say that the universe is an illusion (māyā) is not to say that it is unreal; it is to say, instead, that it is not what it seems to be, that it is something constantly being made. Māyā not only deceives people about the things they think they know; more basically, it limits their knowledge."[133]
+
+In the Upanishads, Māyā is the perceived changing reality and it co-exists with Brahman which is the hidden true reality.[134][135] Maya, or "illusion", is an important idea in the Upanishads, because the texts assert that in the human pursuit of blissful and liberating self-knowledge, it is Maya which obscures, confuses and distracts an individual.[136][137]
+
+Schools of Vedanta
+Main article: Vedanta
+
+Adi Shankara, expounder of Advaita Vedanta and commentator (bhashya) on the Upanishads
+The Upanishads form one of the three main sources for all schools of Vedanta, together with the Bhagavad Gita and the Brahmasutras.[138] Due to the wide variety of philosophical teachings contained in the Upanishads, various interpretations could be grounded on the Upanishads.[note 2][note 8] The schools of Vedānta seek to answer questions about the relation between atman and Brahman, and the relation between Brahman and the world.[139] The schools of Vedanta are named after the relation they see between atman and Brahman:[140]
+
+According to Advaita Vedanta, there is no difference.[140]
+According to Vishishtadvaita the jīvātman is a part of Brahman, and hence is similar, but not identical.
+According to Dvaita, all individual souls (jīvātmans) and matter as eternal and mutually separate entities.
+Other schools of Vedanta include Nimbarkacharya's Svabhavika Bhedabheda, Vallabha's Suddhadvaita, and Chaitanya's Acintya Bhedabheda.[141] The philosopher Adi Shankara has provided commentaries on 11 mukhya Upanishads.[142]
+
+Advaita Vedanta
+Advaita literally means non-duality, and it is a monistic system of thought.[143] It deals with the non-dual nature of Brahman and Atman. Advaita is considered the most influential sub-school of the Vedanta school of Hindu philosophy.[143] Gaudapada was the first person to expound the basic principles of the Advaita philosophy in a commentary on the conflicting statements of the Upanishads.[144] Gaudapada's Advaita ideas were further developed by Shankara (8th century CE).[145][146] King states that Gaudapada's main work, Māṇḍukya Kārikā, is infused with philosophical terminology of Buddhism, and uses Buddhist arguments and analogies.[147] King also suggests that there are clear differences between Shankara's writings and the Brahmasutra,[145][146] and many ideas of Shankara are at odds with those in the Upanishads.[148] Radhakrishnan, on the other hand, suggests that Shankara's views of Advaita were straightforward developments of the Upanishads and the Brahmasutra,[149] and many ideas of Shankara derive from the Upanishads.[150]
+
+Shankara in his discussions of the Advaita Vedanta philosophy referred to the early Upanishads to explain the key difference between Hinduism and Buddhism, stating that Hinduism asserts that Atman (soul, self) exists, whereas Buddhism asserts that there is no soul, no self.[151][152][153]
+
+Shankara used four sentences from the Upanishads, called the Mahāvākyas (Great Sayings), to establish the identity of Atman and Brahman as scriptural truth:
+
+"Prajñānam brahma" - "Consciousness is Brahman" (Aitareya Upanishad)[154]
+"Aham brahmāsmi" - "I am Brahman" (Brihadaranyaka Upanishad)[155]
+"Tat tvam asi" - "That Thou art" (Chandogya Upanishad)[156]
+"Ayamātmā brahma" - "This Atman is Brahman" (Mandukya Upanishad)[157]
+Bhedabheda
+Vijñānabhikṣu countered Advaita emphasis on non-difference of the self and Brahman by pointing to statements from the Upanishads that support difference.[158]
+
+Vishishtadvaita
+Ramanuja (1017–1137 CE), the main proponent of the Vishishtadvaita philosophy, disagreed with Adi Shankara and the Advaita school.[159] Visistadvaita is a synthetic philosophy bridging the monistic Advaita and theistic Dvaita systems of Vedanta.[160] Ramanuja frequently cited the Upanishads, and stated that Vishishtadvaita is grounded in the Upanishads.[161][162]
+
+Ramanuja's Vishishtadvaita interpretation of the Upanishads is that of qualified monism.[163][164] Ramanuja interprets the Upanishadic literature to be teaching a body-soul theory, states Jeaneane Fowler – a professor of Philosophy and Religious Studies, where the Brahman is the dweller in all things, yet also distinct and beyond all things, as the soul, the inner controller, the immortal.[162] The Upanishads, according to the Vishishtadvaita school, teach individual souls to be of the same quality as the Brahman, but quantitatively distinct.[165][166][167]
+
+In the Vishishtadvaita school, the Upanishads are interpreted to be teaching about Ishvara (Vishnu), who is the seat of all auspicious qualities, with all of the empirically perceived world as the body of God who dwells in everything.[162] The school recommends a devotion to godliness and constant remembrance of the beauty and love of a personal god. This ultimately leads one to the oneness with abstract Brahman.[168][169][170] The Brahman in the Upanishads is a living reality, states Fowler, and "the Atman of all things and all beings" in Ramanuja's interpretation.[162]
+
+Dvaita
+The Dvaita school was founded by Madhvacharya (1199–1278 CE).[171] It is regarded as a strongly theistic philosophic exposition of the Upanishads.[160] Madhvacharya, much like Adi Shankara claims for Advaita, and Ramanuja claims for Vishishtadvaita, states that his theistic Dvaita Vedanta is grounded in the Upanishads.[161]
+
+According to the Dvaita school, states Fowler, the "Upanishads that speak of the soul as Brahman, speak of resemblance and not identity".[172] Madhvacharya interprets the Upanishadic teachings of the self becoming one with Brahman, as "entering into Brahman", just like a drop enters an ocean. This to the Dvaita school implies duality and dependence, where Brahman and Atman are different realities. Brahman is a separate, independent and supreme reality in the Upanishads, Atman only resembles the Brahman in limited, inferior, dependent manner according to Madhvacharya.[172][173][174]
+
+Ramanuja's Vishishtadvaita school and Shankara's Advaita school are both nondualism Vedanta schools,[168] both are premised on the assumption that all souls can hope for and achieve the state of blissful liberation; in contrast, Madhvacharya believed that some souls are eternally doomed and damned.[175][176]
+
+Similarities with Platonic thought
+See also: Proto-Indo-European religion and Ṛta
+Several scholars have recognised parallels between the philosophy of Pythagoras and Plato and that of the Upanishads, including their ideas on sources of knowledge, concept of justice and path to salvation, and Plato's allegory of the cave. Platonic psychology with its divisions of reason, spirit and appetite, also bears resemblance to the three Guṇas in the Indian philosophy of Samkhya.[177][178][note 9]
+
+Various mechanisms for such a transmission of knowledge have been conjectured including Pythagoras traveling as far as India; Indian philosophers visiting Athens and meeting Socrates; Plato encountering the ideas when in exile in Syracuse; or, intermediated through Persia.[177][180]
+
+However, other scholars, such as Arthur Berriedale Keith, J. Burnet and A. R. Wadia, believe that the two systems developed independently. They note that there is no historical evidence of the philosophers of the two schools meeting, and point out significant differences in the stage of development, orientation and goals of the two philosophical systems. Wadia writes that Plato's metaphysics were rooted in this life and his primary aim was to develop an ideal state.[178] In contrast, Upanishadic focus was the individual, the self (atman, soul), self-knowledge, and the means of an individual's moksha (freedom, liberation in this life or after-life).[181][182]
+
+Translations
+The Upanishads have been translated into various languages including Persian, Italian, Urdu, French, Latin, German, English, Dutch, Polish, Japanese, Spanish and Russian.[183] The Mughal Emperor Akbar's reign (1556–1586) saw the first translations of the Upanishads into Persian.[184][185] His great-grandson, Dara Shukoh, produced a collection called Sirr-i-Akbar in 1656, wherein 50 Upanishads were translated from Sanskrit into Persian.[186]
+
+Anquetil-Duperron, a French Orientalist, received a manuscript of the Oupanekhat and translated the Persian version into French and Latin, publishing the Latin translation in two volumes in 1801–1802 as Oupnek'hat.[186][184] The French translation was never published.[187] More recently, several translations in French of some Upanishads or the whole of 108 have been published : by indianists Louis Renou, Kausitaki, Svetasvatra, Prasna, Taittiriya Upanisads, 1948;[188] Jean Varenne, Mahâ-Nârâyana Upanisad, 1960,[189] and Sept Upanishads, 1981;[190] Alyette Degrâces-Fadh, Samnyâsa-Upanisad (Upanisad du renoncement), 1989;[191] Martine Buttex, Les 108 Upanishads (full translation), 2012.[192]
+
+The Latin version was the initial introduction of the Upanishadic thought to Western scholars.[193] However, according to Deussen, the Persian translators took great liberties in translating the text and at times changed the meaning.[194]
+
+The first Sanskrit-to-English translation of the Aitareya Upanishad was made by Colebrooke[195] in 1805, and the first English translation of the Kena Upanishad was made by Rammohun Roy in 1816.[196][197]
+
+The first German translation appeared in 1832 and Eduard Roer's English version appeared in 1853. However, Max Mueller's 1879 and 1884 editions were the first systematic English treatment to include the 12 Principal Upanishads.[183] Other major translations of the Upanishads have been by Robert Ernest Hume (13 Principal Upanishads),[198] Paul Deussen (60 Upanishads),[199] Sarvepalli Radhakrishnan (18 Upanishads),[200] Patrick Olivelle (32 Upanishads in two books)[201][202] and Bhānu Swami (13 Upanishads with commentaries of Vaiṣṇava ācāryas). Olivelle's translation won the 1998 A.K. Ramanujan Book Prize for Translation.[203]
+
+Throughout the 1930s, Irish poet W. B. Yeats worked with the Indian-born mendicant-teacher Shri Purohit Swami on their own translation of the Upanishads, eventually titled The Ten Principal Upanishads and published in 1938. This translation was the final piece of work published by Yeats before his death less than a year later.[204]
+
+Reception in the West
+
+German 19th century philosopher Arthur Schopenhauer, impressed by the Upanishads, called the texts "the production of the highest human wisdom".
+The German philosopher Arthur Schopenhauer read the Latin translation and praised the Upanishads in his main work, The World as Will and Representation (1819), as well as in his Parerga and Paralipomena (1851).[205] He found his own philosophy in accord with the Upanishads, which taught that the individual is a manifestation of the one basis of reality. For Schopenhauer, that fundamentally real underlying unity is what we know in ourselves as "will". Schopenhauer used to keep a copy of the Latin Oupnekhet by his side and commented,
+
+In the whole world there is no study so beneficial and so elevating as that of the Upanishads. It has been the solace of my life, it will be the solace of my death.[206]
+
+Schopenhauer's philosophy influenced many famous people and introduced them to the Upanishads. One of them was the Austrian physicist Erwin Schrödinger, who once wrote:
+
+“There is obviously only one alternative,” he wrote, “namely the unification of minds or consciousnesses. Their multiplicity is only apparent, in truth there is only one mind. This is the doctrine of the Upanishads.”[207]
+
+Another German philosopher, Friedrich Wilhelm Joseph Schelling, praised the ideas in the Upanishads,[208] as did others.[209] In the United States, people known as the transcendentalists were influenced by the German idealists. Americans, such as Emerson and Thoreau embraced Schelling's interpretation of Kant's transcendental idealism, as well as his celebration of the romantic, exotic, mystical aspect of the Upanishads. As a result of the influence of these writers, the Upanishads gained renown in Western countries.[210]
+
+The poet T. S. Eliot, inspired by his reading of the Upanishads, based the final portion of his famous poem The Waste Land (1922) upon one of its verses.[211] According to Eknath Easwaran, the Upanishads are snapshots of towering peaks of consciousness.[212]
+
+Juan Mascaró, a professor at the University of Barcelona and a translator of the Upanishads, states that the Upanishads represent for the Hindu approximately what the New Testament represents for the Christian, and that the message of the Upanishads can be summarized in the words, "the kingdom of God is within you".[213]
+
+Paul Deussen in his review of the Upanishads, states that the texts emphasize Brahman-Atman as something that can be experienced, but not defined.[214] This view of the soul and self are similar, states Deussen, to those found in the dialogues of Plato and elsewhere. The Upanishads insisted on oneness of soul, excluded all plurality, and therefore, all proximity in space, all succession in time, all interdependence as cause and effect, and all opposition as subject and object.[214] Max Müller, in his review of the Upanishads, summarizes the lack of systematic philosophy and the central theme in the Upanishads as follows,
+
+There is not what could be called a philosophical system in these Upanishads. They are, in the true sense of the word, guesses at truth, frequently contradicting each other, yet all tending in one direction. The key-note of the old Upanishads is "know thyself," but with a much deeper meaning than that of the γνῶθι σεαυτόν of the Delphic Oracle. The "know thyself" of the Upanishads means, know thy true self, that which underlines thine Ego, and find it and know it in the highest, the eternal Self, the One without a second, which underlies the whole world.
+
+— Max Müller
+The English composer Gustav Holst based several works on Ancient Indian texts, including Hymns from the Rig Veda, The Cloud Messenger and the opera Sāvitri. The Upanishads was one of a small number of books that Holst kept with him for his whole life.[215]
+
+See also
+	Hinduism portal
+The 100 Most Influential Books Ever Written
+Bhagavad Gita
+Hinduism
+Prasthanatrayi
+Notes
+ Central concepts:
+Doniger (1990, pp. 2–3): "The Upanishads supply the basis of later Hindu philosophy; they are widely known and quoted by most well-educated Hindus, and their central ideas have also become a part of the spiritual arsenal of rank-and-file Hindus."
+Dissanayake (1993, p. 39): "The Upanishads form the foundations of Hindu philosophical thought";
+Patrick Olivelle (2014), The Early Upanisads, Oxford University Press, ISBN 978-0195352429, page 3: "Even though theoretically the whole of vedic corpus is accepted as revealed truth [shruti], in reality it is the Upanishads that have continued to influence the life and thought of the various religious traditions that we have come to call Hindu. Upanishads are the scriptures par excellence of Hinduism";
+Michael McDowell and Nathan Brown (2009), World Religions, Penguin, ISBN 978-1592578467, pages 208-210.
+These new concepts and practices include rebirth, samsara, karma, meditation, renunciation and moksha.(Olivelle 1998, pp. xx–xxiv) The Upanishadic, Buddhist and Jain renunciation traditions form parallel traditions, which share some common concepts and interests. While Kuru-Panchala, at the central Ganges Plain, formed the center of the early Upanishadic tradition, Kosala-Magadha at the central Ganges Plain formed the center of the other shramanic traditions.(Samuel 2010)
+ Oliville: "In this Introduction I have avoided speaking of 'the philosophy of the upanishads', a common feature of most introductions to their translations. These documents were composed over several centuries and in various regions, and it is futile to try to discover a single doctrine or philosophy in them."[99]
+ Vedanta has been interpreted as the "last chapters, parts of the Veda" and alternatively as "object, the highest purpose of the Veda".
+ These are believed to pre-date Gautam Buddha (c. 500 BCE)[73]
+ The Muktika manuscript found in colonial era Calcutta is the usual default, but other recensions exist.
+ Some scholars list ten as principal, while most consider twelve or thirteen as principal mukhya Upanishads.[87][88][89]
+ Atman:
+Atman, Oxford Dictionaries, Oxford University Press (2012): "1. real self of the individual; 2. a person's soul";
+John Bowker (2000), The Concise Oxford Dictionary of World Religions, Oxford University Press, ISBN 978-0192800947, See entry for Atman;
+WJ Johnson (2009), A Dictionary of Hinduism, Oxford University Press, ISBN 978-0198610250, See entry for Atman (self);
+Richard King (1995), Early Advaita Vedanta and Buddhism, State University of New York Press, ISBN 978-0791425138, page 64 "Atman as the innermost essence or soul of man, and Brahman as the innermost essence and support of the universe. (...) Thus we can see in the Upanishads, a tendency towards a convergence of microcosm and macrocosm, culminating in the equating of Atman with Brahman".
+Chad Meister (2010), The Oxford Handbook of Religious Diversity, Oxford University Press, ISBN 978-0195340136, page 63: "Even though Buddhism explicitly rejected the Hindu ideas of Atman ("soul") and Brahman, Hinduism treats Sakyamuni Buddha as one of the ten avatars of Vishnu."
+David Lorenzen (2004), The Hindu World (Editors: Sushil Mittal and Gene Thursby), Routledge, ISBN 0-415215277, pages 208-209: "Advaita and nirguni movements, on the other hand, stress an interior mysticism in which the devotee seeks to discover the identity of individual soul (atman) with the universal ground of being (brahman) or to find god within himself".
+ Collins 2000, p. 195: "The breakdown of the Vedic cults is more obscured by retrospective ideology than any other period in Indian history. It is commonly assumed that the dominant philosophy now became an idealist monism, the identification of atman (self) and Brahman (Spirit), and that this mysticism was believed to provide a way to transcend rebirths on the wheel of karma. This is far from an accurate picture of what we read in the Upanishads. It has become traditional to view the Upanishads through the lens of Shankara's Advaita interpretation. This imposes the philosophical revolution of about 700 C.E. upon a very different situation 1,000 to 1,500 years earlier. Shankara picked out monist and idealist themes from a much wider philosophical lineup."
+ For instances of Platonic pluralism in the early Upanishads see Randall.[179]

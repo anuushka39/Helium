@@ -11,8 +11,8 @@ from app.services.chat_service import (
     format_history
 )
 from app.services.error_handler import handle_rag_error
-from rag import answer_from_page
-
+# from rag import answer_from_page
+from rag import answer_with_sources  
 router = APIRouter()
 
 @router.post("/ask")
@@ -21,13 +21,19 @@ def ask_question(data: QuestionRequest):
         messages = get_chat_history(data.url)
         history = format_history(messages)
 
-        answer = answer_from_page(
-            url=data.url,
-            question=data.question,
-            api_key=data.api_key,
-            history=history,
-            page_content=data.page_content
+        # answer = answer_from_page(
+        #     url=data.url,
+        #     question=data.question,
+        #     api_key=data.api_key,
+        #     history=history,
+        #     page_content=data.page_content
+        # )
+
+        result = answer_with_sources(
+            url=data.url, question=data.question, api_key=data.api_key,
+            history=history, page_content=data.page_content
         )
+        answer = result["answer"]
         # saving & Encrypt messages before saving in Redis
         save_chat_history(
             data.url,
@@ -35,7 +41,8 @@ def ask_question(data: QuestionRequest):
             answer
         )
 
-        return {"answer": answer}
+        # return {"answer": answer}
+        return {"answer": answer, "sources": result["sources"], "cache_hit": result["cache_hit"]}
 
     except HTTPException:
         raise

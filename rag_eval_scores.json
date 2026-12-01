@@ -1,0 +1,81 @@
+{
+  "url": "https://www.geeksforgeeks.org/interview-experiences/amazon-interview-questions/",
+  "num_questions_generated": 5,
+  "num_scored": 5,
+  "num_ungrounded": 0,
+  "num_rag_failed": 0,
+  "grounded_rate": 1.0,
+  "scores_cover": "grounded answers only; ungrounded answers and failed RAG calls are excluded",
+  "scores": {
+    "faithfulness": 0.5,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": 1.0
+  },
+  "failed_samples_per_metric": {
+    "faithfulness": 4,
+    "answer_relevancy": 5,
+    "context_precision": 5,
+    "context_recall": 4
+  },
+  "rag_system": {
+    "provider": "gemini",
+    "llm": "gemini-3.5-flash-lite",
+    "embedding": "gemini-embedding-2"
+  },
+  "evaluator": {
+    "provider": "gemini",
+    "llm": "gemini-3.5-flash-lite",
+    "embedding": "gemini-embedding-2"
+  },
+  "reference_note": "References are LLM-generated from the page and NOT human-verified ground truth.",
+  "samples": [
+    {
+      "user_input": "What time complexity does a HashMap provide on average for insertion, deletion, and retrieval?",
+      "response": "Hello! I am Helium, your AI web assistant. \n\nBased on the provided context, a HashMap provides an average **O(1)** time complexity for insertion, deletion, and retrieval.",
+      "reference": "Average O(1) time complexity.",
+      "faithfulness": 0.5,
+      "answer_relevancy": null,
+      "context_precision": null,
+      "context_recall": 1.0
+    },
+    {
+      "user_input": "What are the four pillars of Object-Oriented Programming listed in the text?",
+      "response": "Hello! I am Helium, your AI web assistant. Based on the provided context, the four pillars of Object-Oriented Programming (OOP) are:\n\n* **Encapsulation:** Bundles data and methods into a single class while restricting direct access to data (hides data by restricting direct access and focuses on how data is protected).\n* **Abstraction:** Hides implementation details and exposes only the essential functionality (focuses on what an object does and is achieved using abstract classes and interfaces).\n* **Inheritance:** Allows one class to inherit the properties and behavior of another class (reduces code duplication, improves maintainability, makes it easier to extend existing classes, and supports hierarchical relationships).\n* **Polymorphism:** Enables the same interface or function to behave differently for different objects.",
+      "reference": "Encapsulation, Abstraction, Inheritance, and Polymorphism.",
+      "faithfulness": null,
+      "answer_relevancy": null,
+      "context_precision": null,
+      "context_recall": null
+    },
+    {
+      "user_input": "What is the primary difference in traversal order between Breadth First Search (BFS) and Depth First Search (DFS)?",
+      "response": "Hello! I am Helium, your AI web assistant. Based on the provided context, the primary differences in traversal order are:\n\n* **Breadth First Search (BFS):** Explores nodes level by level.\n* **Depth First Search (DFS):** Explores as far as possible along one path before backtracking (depth first).",
+      "reference": "BFS explores nodes level by level, whereas DFS explores as far as possible along one path before backtracking.",
+      "faithfulness": null,
+      "answer_relevancy": null,
+      "context_precision": null,
+      "context_recall": null
+    },
+    {
+      "user_input": "Which specific algorithm is recommended for detecting a cycle in a linked list efficiently?",
+      "response": "The most efficient way to detect a cycle in a linked list is Floyd's Cycle Detection Algorithm (also known as the Tortoise and Hare Algorithm).",
+      "reference": "Floyd's Cycle Detection Algorithm (Tortoise and Hare Algorithm).",
+      "faithfulness": null,
+      "answer_relevancy": null,
+      "context_precision": null,
+      "context_recall": null
+    },
+    {
+      "user_input": "According to the sections on Polymorphism and Method Overloading, how is compile-time polymorphism achieved?",
+      "response": "According to the provided context, compile-time polymorphism is achieved through function or operator overloading. \n\n*(Note: The context does not contain a separate section specifically titled \"Method Overloading,\" but it explains that compile-time polymorphism is achieved through function or operator overloading.)*",
+      "reference": "It is achieved through function or operator overloading.",
+      "faithfulness": null,
+      "answer_relevancy": null,
+      "context_precision": null,
+      "context_recall": null
+    }
+  ],
+  "ungrounded_answers": [],
+  "rag_failures": []
+}

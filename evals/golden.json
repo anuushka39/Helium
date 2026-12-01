@@ -1,0 +1,122 @@
+[
+  {
+    "page": "pages/page_1.txt",
+    "question": "Why does Romeo agree to sneak into the Capulet party?",
+    "evidence": "Romeo agrees that going to the party is a splendid idea, for he longs to catch a glimpse of his darling Rosaline.",
+    "answer_contains": ["Rosaline", "glimpse|see|catch sight"]
+  },
+  {
+    "page": "pages/page_1.txt",
+    "question": "What punishment does Prince Escalus give Romeo after Tybalt is killed?",
+    "evidence": "the Prince decides that Romeo should not be executed but banished from Verona instead",
+    "answer_contains": ["banish", "Verona"]
+  },
+  {
+    "page": "pages/page_1.txt",
+    "question": "Why did Friar Laurence's letter never reach Romeo in Mantua?",
+    "evidence": "A plague had broken out and Friar John was quarantined for fear he was infected.",
+    "answer_contains": ["plague", "quarantine", "Friar John"]
+  },
+  {
+    "page": "pages/page_1.txt",
+    "question": "How long will Friar Laurence's potion keep Juliet in a death-like state?",
+    "evidence": "it will keep her the lifeless state for forty-two hours",
+    "answer_contains": ["forty-two|42", "hours"]
+  },
+  {
+    "page": "pages/page_1.txt",
+    "question": "How do the Capulets and Montagues choose to remember Romeo and Juliet at the end of the play?",
+    "evidence": "Capulet and Montague vow to end their war and they decide to erect golden statues of the star-crossed lovers",
+    "answer_contains": ["golden statues|statues", "end their war|end the feud|vow"]
+  },
+  {
+    "page": "pages/page_2.txt",
+    "question": "What were the financial terms of Westinghouse's 1888 licensing deal for Tesla's induction motor?",
+    "evidence": "a licensing deal with George Westinghouse for Tesla's polyphase induction motor and transformer designs for $60,000 in cash and stock",
+    "answer_contains": ["$60,000", "royalty", "$2.50"]
+  },
+  {
+    "page": "pages/page_2.txt",
+    "question": "What problem led Tesla to invent the oscillating transformer, later called the Tesla coil?",
+    "evidence": "the high-frequency current overheated the iron core and melted the insulation",
+    "answer_contains": ["overheat", "iron core", "insulation"]
+  },
+  {
+    "page": "pages/page_2.txt",
+    "question": "What was the Wardenclyffe Tower project meant to do, and why was it never finished?",
+    "evidence": "an intercontinental wireless communication and power transmitter, but ran out of funding before he could complete it",
+    "answer_contains": ["wireless", "communication|power", "funding|ran out of"]
+  },
+  {
+    "page": "pages/page_2.txt",
+    "question": "What was Tesla's cause of death, and where did he die?",
+    "evidence": "ruled that the cause of death had been coronary thrombosis",
+    "answer_contains": ["coronary thrombosis", "hotel room|Hotel New Yorker", "1943"]
+  },
+  {
+    "page": "pages/page_2.txt",
+    "question": "Why is the SI unit of magnetic flux density called the tesla?",
+    "evidence": "named the International System of Units (SI) measurement of magnetic flux density the tesla in his honor",
+    "answer_contains": ["General Conference on Weights and Measures", "1960", "honor"]
+  },
+  {
+    "page": "pages/page_3.txt",
+    "question": "Which university is Dr. Sudhir Singh associated with?",
+    "evidence": "Dr. Sudhir Singh is known for his association with Indira Gandhi Delhi Technical University for Women (IGDTUW)",
+    "answer_contains": ["IGDTUW|Indira Gandhi Delhi Technical University for Women"]
+  },
+  {
+    "page": "pages/page_3.txt",
+    "question": "What was the focus of the study Sudhir Singh collaborated on that was published in Scientific Reports?",
+    "evidence": "a comparative assessment of empirical and hybrid machine learning models for estimating daily reference evapotranspiration",
+    "answer_contains": ["evapotranspiration", "empirical", "hybrid", "machine learning"]
+  },
+  {
+    "page": "pages/page_3.txt",
+    "question": "Why is reference evapotranspiration an important parameter?",
+    "evidence": "an essential parameter in agriculture and water resource management",
+    "answer_contains": ["agriculture", "water resource management|water"]
+  },
+  {
+    "page": "pages/page_3.txt",
+    "question": "Is there public information about Sudhir Singh's degrees and earlier career?",
+    "evidence": "details about his academic journey, degrees, or earlier career stages are not publicly visible",
+    "answer_contains": ["not publicly|not visible|limited", "degrees|academic journey|earlier career"]
+  },
+  {
+    "page": "pages/page_3.txt",
+    "question": "What practical areas does Sudhir Singh's research contribute to?",
+    "evidence": "His work contributes to efforts aimed at improving agricultural planning, optimizing water usage",
+    "answer_contains": ["agricultural planning|agriculture", "water usage|water"]
+  },
+  {
+    "page": "pages/page_4.txt",
+    "question": "What does the Sanskrit word Upanishad originally mean, and how did its meaning change?",
+    "evidence": "referring to the student sitting down near the teacher while receiving spiritual knowledge",
+    "answer_contains": ["connection|equivalence", "sitting near|sitting down near", "teacher"]
+  },
+  {
+    "page": "pages/page_4.txt",
+    "question": "How many Upanishads are known, and which are considered the most important?",
+    "evidence": "108 Upanishads are known, of which the first dozen or so are the oldest and most important",
+    "answer_contains": ["108", "first dozen|mukhya|principal"]
+  },
+  {
+    "page": "pages/page_4.txt",
+    "question": "What are the Mahavakyas, and how did Shankara use them?",
+    "evidence": "Shankara used four sentences from the Upanishads, called the Mahāvākyas (Great Sayings)",
+    "answer_contains": ["four", "Great Sayings|Mahāvākyas|Mahavakyas", "identity|Atman and Brahman"]
+  },
+  {
+    "page": "pages/page_4.txt",
+    "question": "Does calling the universe Maya mean the world is unreal?",
+    "evidence": "to say that the universe is an illusion (māyā) is not to say that it is unreal",
+    "answer_contains": ["not what it seems", "unreal|not unreal|misleading"]
+  },
+  {
+    "page": "pages/page_4.txt",
+    "question": "Who translated the Upanishads into Persian in the 1600s, and how many did the collection include?",
+    "evidence": "produced a collection called Sirr-i-Akbar in 1656, wherein 50 Upanishads were translated from Sanskrit into Persian",
+    "answer_contains": ["Dara Shukoh", "Sirr-i-Akbar", "50", "1656"]
+  }
+]
