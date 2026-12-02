@@ -7,73 +7,76 @@
   "grounded_rate": 1.0,
   "scores_cover": "grounded answers only; ungrounded answers and failed RAG calls are excluded",
   "scores": {
-    "faithfulness": 0.5,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": 1.0
+    "faithfulness": 0.1333,
+    "answer_relevancy": 0.819,
+    "context_precision": 0.9,
+    "context_recall": 0.6
   },
   "failed_samples_per_metric": {
-    "faithfulness": 4,
-    "answer_relevancy": 5,
-    "context_precision": 5,
-    "context_recall": 4
+    "faithfulness": 0,
+    "answer_relevancy": 0,
+    "context_precision": 0,
+    "context_recall": 0
   },
   "rag_system": {
     "provider": "gemini",
     "llm": "gemini-3.5-flash-lite",
-    "embedding": "gemini-embedding-2"
+    "embedding": "gemini-embedding-001"
   },
   "evaluator": {
-    "provider": "gemini",
-    "llm": "gemini-3.5-flash-lite",
-    "embedding": "gemini-embedding-2"
+    "llm_provider": "ollama",
+    "llm": "qwen2.5:3b",
+    "embedding_provider": "sentence-transformers",
+    "embedding": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+    "question_generation_provider": "gemini",
+    "question_generation_llm": "gemini-3.5-flash-lite"
   },
   "reference_note": "References are LLM-generated from the page and NOT human-verified ground truth.",
   "samples": [
     {
       "user_input": "What time complexity does a HashMap provide on average for insertion, deletion, and retrieval?",
-      "response": "Hello! I am Helium, your AI web assistant. \n\nBased on the provided context, a HashMap provides an average **O(1)** time complexity for insertion, deletion, and retrieval.",
+      "response": "Hello! I am Helium, your AI web assistant. \n\nBased on the provided context, a HashMap provides an average $O(1)$ time complexity for insertion, deletion, and retrieval.",
       "reference": "Average O(1) time complexity.",
-      "faithfulness": 0.5,
-      "answer_relevancy": null,
-      "context_precision": null,
+      "faithfulness": 0.6666666666666666,
+      "answer_relevancy": 0.9573013477418071,
+      "context_precision": 0.9999999999,
       "context_recall": 1.0
     },
     {
-      "user_input": "What are the four pillars of Object-Oriented Programming listed in the text?",
-      "response": "Hello! I am Helium, your AI web assistant. Based on the provided context, the four pillars of Object-Oriented Programming (OOP) are:\n\n* **Encapsulation:** Bundles data and methods into a single class while restricting direct access to data (hides data by restricting direct access and focuses on how data is protected).\n* **Abstraction:** Hides implementation details and exposes only the essential functionality (focuses on what an object does and is achieved using abstract classes and interfaces).\n* **Inheritance:** Allows one class to inherit the properties and behavior of another class (reduces code duplication, improves maintainability, makes it easier to extend existing classes, and supports hierarchical relationships).\n* **Polymorphism:** Enables the same interface or function to behave differently for different objects.",
+      "user_input": "What are the four fundamental pillars of Object-Oriented Programming listed in the article?",
+      "response": "Hello! I am Helium, your AI web assistant. \n\nBased on the provided context, the Four Pillars of Object-Oriented Programming (OOP) are:\n\n* **Encapsulation:** Bundles data and methods into a single class while restricting direct access to data.\n* **Abstraction:** Hides implementation details and exposes only the essential functionality.\n* **Inheritance:** Allows one class to inherit the properties and behavior of another class.\n* **Polymorphism:** Enables the same interface or function to behave differently for different objects.",
       "reference": "Encapsulation, Abstraction, Inheritance, and Polymorphism.",
-      "faithfulness": null,
-      "answer_relevancy": null,
-      "context_precision": null,
-      "context_recall": null
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9159119000333917,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0
     },
     {
-      "user_input": "What is the primary difference in traversal order between Breadth First Search (BFS) and Depth First Search (DFS)?",
-      "response": "Hello! I am Helium, your AI web assistant. Based on the provided context, the primary differences in traversal order are:\n\n* **Breadth First Search (BFS):** Explores nodes level by level.\n* **Depth First Search (DFS):** Explores as far as possible along one path before backtracking (depth first).",
-      "reference": "BFS explores nodes level by level, whereas DFS explores as far as possible along one path before backtracking.",
-      "faithfulness": null,
-      "answer_relevancy": null,
-      "context_precision": null,
-      "context_recall": null
+      "user_input": "How does the data structure used for BFS differ from the one used for DFS according to the table?",
+      "response": "According to the provided table, the data structures used are:\n\n* **BFS (Breadth First Search):** Uses a **Queue**.\n* **DFS (Depth First Search):** Uses a **Stack / Recursion**.",
+      "reference": "BFS uses a Queue, while DFS uses a Stack or Recursion.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.4888608115913562,
+      "context_precision": 0.99999999995,
+      "context_recall": 0.0
     },
     {
-      "user_input": "Which specific algorithm is recommended for detecting a cycle in a linked list efficiently?",
-      "response": "The most efficient way to detect a cycle in a linked list is Floyd's Cycle Detection Algorithm (also known as the Tortoise and Hare Algorithm).",
-      "reference": "Floyd's Cycle Detection Algorithm (Tortoise and Hare Algorithm).",
-      "faithfulness": null,
-      "answer_relevancy": null,
-      "context_precision": null,
-      "context_recall": null
+      "user_input": "What algorithm is mentioned as the most efficient way to detect a cycle in a linked list, and how do its two pointers move?",
+      "response": "Hello! I am Helium, your AI web assistant. Based on the provided context, here is the answer to your question:\n\n* **Algorithm:** The most efficient way to detect a cycle in a linked list is Floyd's Cycle Detection Algorithm (also known as the Tortoise and Hare Algorithm).\n* **Movement of Pointers:** The algorithm uses two pointers—slow and fast. The slow pointer moves one node at a time, while the fast pointer moves two nodes at a time.",
+      "reference": "Floyd's Cycle Detection Algorithm (Tortoise and Hare Algorithm); the slow pointer moves one node at a time and the fast pointer moves two nodes at a time.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.882641680347143,
+      "context_precision": 0.99999999995,
+      "context_recall": 1.0
     },
     {
-      "user_input": "According to the sections on Polymorphism and Method Overloading, how is compile-time polymorphism achieved?",
-      "response": "According to the provided context, compile-time polymorphism is achieved through function or operator overloading. \n\n*(Note: The context does not contain a separate section specifically titled \"Method Overloading,\" but it explains that compile-time polymorphism is achieved through function or operator overloading.)*",
-      "reference": "It is achieved through function or operator overloading.",
-      "faithfulness": null,
-      "answer_relevancy": null,
-      "context_precision": null,
-      "context_recall": null
+      "user_input": "According to the steps for designing a URL Shortening Service, where are frequently accessed mappings stored after the short code is generated and stored in the database?",
+      "response": "Hello! I am Helium, your AI web assistant. \n\nAccording to the steps for designing a URL Shortening Service, frequently accessed mappings are stored in the **cache**.",
+      "reference": "They are stored in the cache.",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.8505233953787058,
+      "context_precision": 0.49999999995,
+      "context_recall": 0.0
     }
   ],
   "ungrounded_answers": [],

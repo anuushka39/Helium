@@ -14,15 +14,9 @@ from langchain_core.embeddings import Embeddings
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from app.core.config import CloudflareEmbeddings
+# from app.core.config import CloudflareEmbeddings
 from langchain_openai import ChatOpenAI
-from app.core.config import (
-    API_BASE_URL,
-    HEADERS,
-    LLM_MODEL,
-    EMBED_MODEL,
-    run
-)
+# from app.core.config import ( API_BASE_URL, HEADERS, cloudflare_LLM_MODEL, cloudflare_EMBED_MODEL, run)
 load_dotenv()
         
 # 1 load ---------------------------------------------------------------- 
@@ -102,7 +96,7 @@ def build_llm(api_key=None):
 
 # def build_llm(api_key=None):
 #     return ChatOpenAI(
-#         model=LLM_MODEL,
+#         model=cloudflare_LLM_MODEL,
 #         base_url=API_BASE_URL.replace("/ai/run/", "/ai/v1/"),
 #         api_key=api_key,
 #         max_tokens=8192,

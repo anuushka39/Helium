@@ -13,45 +13,38 @@ import argparse
 import json
 import os
 import pandas as pd
-from google import genai
 from dotenv import load_dotenv
+
+#gemini llm,embedding imports------
+# from google import genai
 from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
+# from ragas.embeddings import GoogleEmbeddings
+# from ragas.llms import llm_factory
+
 from ragas import EvaluationDataset, evaluate
-from ragas.embeddings import LangchainEmbeddingsWrapper
-from ragas.llms import LangchainLLMWrapper
-from ragas.embeddings import GoogleEmbeddings
-from ragas.llms import llm_factory
-# from ragas.metrics.collections import Faithfulness, ContextPrecisionWithReference, ContextRecall, AnswerRelevancy
-from ragas.metrics.collections import (
-    Faithfulness,
-    ContextPrecision,
-    ContextRecall,
-    AnswerRelevancy,
-)
+# from ragas.embeddings import LangchainEmbeddingsWrapper
+# from ragas.llms import LangchainLLMWrapper
+from ragas.metrics.collections import ( Faithfulness, ContextPrecision, ContextRecall, AnswerRelevancy,)
 from ragas.run_config import RunConfig
 
+from app.core.config import ST_LLM, ST_EMBEDDING
+
 load_dotenv()  # same .env the application uses
+
 #uncomment this if quota reset
 # RAG_ENV = ["CLOUDFLARE_API_TOKEN", "CLOUDFLARE_ACCOUNT_ID", "LLM_PROVIDER", "EMBED_PROVIDER",
 #            "CLOUDFLARE_LLM_MODEL", "CLOUDFLARE_EMBED_MODEL"]
 RAG_ENV = ["GEMINI_API_KEY", "GEMINI_LLM", "GEMINI_EMBEDDING"]
 # EVAL_ENV = ["GEMINI_API_KEY", "GEMINI_LLM", "GEMINI_EMBEDDING"]
-EVAL_ENV = RAG_ENV
+EVAL_ENV = []
+
 MAX_PAGE_CHARS = 20000  # cap on page text sent to the question generator (cost control)
 
-
-client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-
-evaluator_llm = llm_factory(
-    os.environ["GEMINI_LLM"],
-    provider="google",
-    client=client
-)
-
-evaluator_embeddings = GoogleEmbeddings(
-    client=client,
-    model=os.environ["GEMINI_EMBEDDING"]
-)
+# Local RAGAS evaluator
+# evaluator_llm = LangchainLLMWrapper(ST_LLM)
+# evaluator_embeddings = LangchainEmbeddingsWrapper(ST_EMBEDDING)
+evaluator_llm = ST_LLM
+evaluator_embeddings = ST_EMBEDDING
 
 def check_env():
     missing = [k for k in RAG_ENV + EVAL_ENV if not os.getenv(k)]
@@ -97,7 +90,7 @@ def main():
 
     # Gemini only: one LLM for question generation and judging, plus the evaluation embeddings.
     gemini_llm = ChatGoogleGenerativeAI(model=gemini_model, google_api_key=gemini_key, temperature=0, max_retries=1)
-    gemini_emb = GoogleGenerativeAIEmbeddings(model=os.environ["GEMINI_EMBEDDING"], google_api_key=gemini_key)
+    # gemini_emb = GoogleGenerativeAIEmbeddings(model=os.environ["GEMINI_EMBEDDING"], google_api_key=gemini_key)
 
     # 1) Load the page once with the app's loader; page_content below avoids a second download.
     page_text = rag.load_pages([args.url])[0].page_content
@@ -128,6 +121,7 @@ def main():
 
     # 4) RAGAS scoring with Gemini as judge and embeddings (skipped when nothing is scorable).
      # 4) RAGAS scoring: collections API, one sample at a time, Gemini judge only.
+     #4 ) # RAGAS scoring with local Qwen LLM and Sentence Transformers embeddings
     metrics = {
         "faithfulness": Faithfulness(llm=evaluator_llm),
         "answer_relevancy": AnswerRelevancy(llm=evaluator_llm, embeddings=evaluator_embeddings),
@@ -186,8 +180,16 @@ def main():
             "llm": os.environ["GEMINI_LLM"],
             "embedding": os.environ["GEMINI_EMBEDDING"]
         },
-        "evaluator": {"provider": "gemini", "llm": gemini_model,  # question generation + judging
-                      "embedding": os.environ["GEMINI_EMBEDDING"]},
+        # "evaluator": {"provider": "gemini", "llm": gemini_model,  # question generation + judging
+        #               "embedding": os.environ["GEMINI_EMBEDDING"]},
+        "evaluator": {
+            "llm_provider": "ollama",
+            "llm": "qwen2.5:3b",
+            "embedding_provider": "sentence-transformers",
+            "embedding": "sentence-transformers/multi-qa-MiniLM-L6-cos-v1",
+            "question_generation_provider": "gemini",
+            "question_generation_llm": gemini_model
+        },
         "reference_note": "References are LLM-generated from the page and NOT human-verified ground truth.",
         "samples": samples,
         "ungrounded_answers": ungrounded,
@@ -205,10 +207,11 @@ def main():
     if not rows:
         raise SystemExit("No grounded answers to score (all RAG calls failed or fell back to general knowledge).")
     if any(failed.values()):
-        print("\nWARNING: some Gemini evaluation jobs failed (e.g. quota or rate limits). The underlying errors "
-              "are logged above by RAGAS. No other provider was used; failed samples are null in the JSON.")
+        # print("\nWARNING: some Gemini evaluation jobs failed (e.g. quota or rate limits). The underlying errors "
+        #       "are logged above by RAGAS. No other provider was used; failed samples are null in the JSON.")
+        print("\nWARNING: some local RAGAS evaluation jobs failed")
     if all(v == len(rows) for v in failed.values()):
-        raise SystemExit("All evaluation jobs failed, so no scores were produced. Check the Gemini errors above.")
+        raise SystemExit("All evaluation jobs failed, so no scores were produced. Check the local evaluator and RAGAS errors above.")
 
 
 if __name__ == "__main__":
