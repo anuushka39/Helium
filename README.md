@@ -346,7 +346,7 @@ Use the extension's key-verification flow to provide a Gemini API key. A tempora
 
 ## License
 
-No license information was verified in the inspected repository. Add a `LICENSE` file before presenting the project as open source under a specific license.
+MIT
 
 ---
 
