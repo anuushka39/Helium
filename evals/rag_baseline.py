@@ -1,7 +1,7 @@
 import os
 import time
 os.environ.setdefault("USER_AGENT", "Helium/1.0")  # must be set before WebBaseLoader is used
-from dotenv import load_dotenv
+from dotenv import load_dotenv 
 from langchain_chroma import Chroma
 from langchain_community.document_loaders import WebBaseLoader
 from langchain_core.documents import Document
@@ -14,12 +14,12 @@ from langchain_openai import ChatOpenAI
 from app.core.config import (
     API_BASE_URL,
     HEADERS,
-    LLM_MODEL,
-    EMBED_MODEL,
+    cloudflare_LLM_MODEL,
+    cloudflare_EMBED_MODEL,
     run
 )
 
-load_dotenv()
+load_dotenv(override=True) 
 
 # 1 load ---------------------------------------------------------------- 
 def keep_article_only(text):
@@ -84,7 +84,7 @@ Question:
 
 def build_llm(api_key=None):
     return ChatOpenAI(
-        model=LLM_MODEL,
+        model=cloudflare_LLM_MODEL,
         base_url=API_BASE_URL.replace("/ai/run/", "/ai/v1/"),
         api_key=api_key,
         max_tokens=8192,

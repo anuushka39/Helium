@@ -2,7 +2,7 @@ from fastapi import APIRouter, HTTPException
 from google import genai
 
 from app.models.schemas import VerifyKeyRequest
-from app.core.config import GEMINI_MODEL
+from app.core.config import GEMINI_LLM
 
 router = APIRouter()
 
@@ -14,7 +14,7 @@ def verify_key(data: VerifyKeyRequest):
         test_client = genai.Client(api_key=data.api_key)
 
         response = test_client.models.generate_content(
-            model=GEMINI_MODEL,
+            model=GEMINI_LLM,
             contents="Reply with OK."
         )
 
@@ -29,8 +29,9 @@ def verify_key(data: VerifyKeyRequest):
     except HTTPException:
         raise
 
-    except Exception:
+    except Exception as e:
+        print("Gemini verification error:", repr(e))
         raise HTTPException(
-            status_code=401,
-            detail="Invalid API key or Gemini access unavailable. Check your key and API access."
+            status_code=500,
+            detail=f"Gemini verification failed: {str(e)}"
         )

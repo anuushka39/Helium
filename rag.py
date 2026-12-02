@@ -1,3 +1,4 @@
+import re
 import hashlib
 import os
 import threading
@@ -17,8 +18,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 # from app.core.config import CloudflareEmbeddings
 from langchain_openai import ChatOpenAI
 # from app.core.config import ( API_BASE_URL, HEADERS, cloudflare_LLM_MODEL, cloudflare_EMBED_MODEL, run)
-load_dotenv()
-        
+load_dotenv(override=True) 
+
 # 1 load ---------------------------------------------------------------- 
 def keep_article_only(text):
     lines = text.split("\n")
@@ -41,9 +42,51 @@ def load_pages(urls):
     return docs
 
 # 2) SPLIT---------------------------------------------------------
+# def split_pages(docs):
+#     splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=150)
+#     chunks = splitter.split_documents(docs)
+#     if not chunks:
+#         raise ValueError("No content extracted from the webpages!")
+#     print("Total chunks:", len(chunks))
+#     return chunks
+CHUNK_MODE = os.getenv("HELIUM_CHUNK_MODE", "sections")  # "sections" or "fixed" (old behaviour, for A/B runs)
+MAX_SECTION_CHARS = 1500
+NUM_HEADING = re.compile(r"^\s*(\d{1,3})\.(?:\s+\S.*)?\s*$")  # "9." or "9. How can you ..."; not "9.5 GB"
+
+def split_numbered_sections(text):
+    """Split at numbered headings, but only when the numbers run 1, 2, 3, ... in order."""
+    sections, current, last_num = [], [], 0
+    for line in text.split("\n"):
+        m = NUM_HEADING.match(line)
+        if m and int(m.group(1)) == last_num + 1:
+            if current:
+                sections.append("\n".join(current))
+            current, last_num = [line], last_num + 1
+        else:
+            current.append(line)
+    if current:
+        sections.append("\n".join(current))
+    return sections if last_num >= 2 else [text]
+
 def split_pages(docs):
-    splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=150)
-    chunks = splitter.split_documents(docs)
+    fixed = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=150)
+    long_section = RecursiveCharacterTextSplitter(chunk_size=MAX_SECTION_CHARS, chunk_overlap=150)
+    chunks = []
+    for doc in docs:
+        sections = split_numbered_sections(doc.page_content) if CHUNK_MODE == "sections" else [doc.page_content]
+        if len(sections) < 3:
+            why = "HELIUM_CHUNK_MODE=fixed" if CHUNK_MODE != "sections" else "no numbered sections found"
+            print(f"Chunking: fixed-size splitter ({why})")
+            chunks.extend(fixed.split_documents([doc]))
+            continue
+        print(f"Chunking: {len(sections)} sections split at numbered headings")
+        for section in sections:
+            heading = section.split("\n", 1)[0]
+            pieces = [section] if len(section) <= MAX_SECTION_CHARS else long_section.split_text(section)
+            for j, piece in enumerate(pieces):
+                if piece.strip():
+                    text = piece if j == 0 else f"{heading}\n{piece}"  # continuation pieces keep their heading
+                    chunks.append(Document(page_content=text, metadata=dict(doc.metadata)))
     if not chunks:
         raise ValueError("No content extracted from the webpages!")
     print("Total chunks:", len(chunks))
@@ -69,6 +112,7 @@ def build_retriever(chunks, api_key=None, collection_name=None):
 PROMPT = ChatPromptTemplate.from_template(
     """You are Helium, an AI web assistant.
 Answer the question using only the context below.
+Start directly with the answer. Do not greet the user or introduce yourself.
 Give a clear, complete answer in a few short paragraphs or bullet points.
 If the context only covers part of the question, answer that part and say what is missing.
 Say "I don't know" only if the context has nothing relevant.
@@ -182,38 +226,21 @@ Last question: {question}"""
     return rewritten or question
 
 def final_answer(question, context, rag_answer, llm, history="(none)"):
-    evaluation_prompt = f"""
-    Evaluate whether the given answer sufficiently answers the user's question.
-    Conversation so far:
-    {history}
-    User Question: {question}
-    Retrieved Context: {context}
-    RAG Answer: {rag_answer}
-    If the answer is relevant, complete, and adequately supported by
-    the retrieved context, return exactly: SUFFICIENT
-    IMPORTANT:
-    If the RAG answer says that the context does not contain enough
-    information, says "I don't know", or fails to provide the actual
-    information requested, classify it as INSUFFICIENT.
-
-    An answer explaining that information is missing is NOT a
-    sufficient answer.
-
-    Evaluate whether the user's actual question has been answered,
-    not whether the RAG answer correctly describes the retrieved context.
-    """
-    response = llm.invoke(evaluation_prompt)
-    evaluation = response.content
-
-    if isinstance(evaluation, list):
-        evaluation = " ".join(
-            item["text"] if isinstance(item, dict) else str(item)
-            for item in evaluation
-        )
-
-    evaluation = evaluation.strip()
-    if evaluation.upper() == "SUFFICIENT":
+    evaluation_prompt = f"""You are checking an answer that was written from webpage excerpts.
+Conversation so far: {history}
+User question: {question}
+Webpage excerpts (the ONLY context the answer was allowed to use): {context}
+Answer to check: {rag_answer}
+Reply SUFFICIENT only if BOTH are true:
+1. The answer gives the information the question asks for.
+2. Every key fact in the answer can be found in the excerpts above.
+Reply INSUFFICIENT if the answer says the information is missing, says "I don't know",
+contains facts that are not in the excerpts, or does not answer the question.
+Reply with exactly one word: SUFFICIENT or INSUFFICIENT."""
+    verdict = extract_answer(llm.invoke(evaluation_prompt)).strip().upper()
+    if verdict.startswith("SUFFICIENT"):  # "INSUFFICIENT" does not start with it
         return rag_answer, False
+        
     general_prompt = f"""
     Answer the following question accurately and comprehensively
     using your own knowledge.
@@ -341,9 +368,11 @@ def answer_with_sources(url, question, api_key, history="(none)", page_content="
     llm = build_llm(api_key)
     search_query = rewrite_question(question, history, llm)
     rag_answer, docs = ask(question, index.retriever, llm, history, search_query)
-    context = "\n\n".join(doc.page_content for doc in index.chunks)
+    # context = "\n\n".join(doc.page_content for doc in index.chunks)
+    context = "\n\n".join(doc.page_content for doc in docs)   # was: index.chunks
     answer, used_general_knowledge = final_answer(question, context, rag_answer, llm, history)
     # If the page was not enough, the answer did not come from these chunks: show no sources.
+    # grounded = answer is supported by the chunks listed in "sources".
     sources = [] if used_general_knowledge else [
         {"id": i, "text": doc.page_content} for i, doc in enumerate(docs, 1)
     ]

@@ -1,0 +1,5 @@
+{
+    "A supported, short context   (expect high)": 1.0,
+    "B fabricated answer          (expect ~0)": 0.0,
+    "C supported, 4 chunks ~3k ch (expect high)": 0.0
+}

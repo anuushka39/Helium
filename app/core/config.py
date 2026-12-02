@@ -1,8 +1,8 @@
 import os
 import requests
-from dotenv import load_dotenv
+from dotenv import load_dotenv 
 
-load_dotenv()
+load_dotenv(override=True) 
 
 # Redis configuration
 REDIS_HOST = os.getenv("REDIS_HOST")
@@ -22,7 +22,7 @@ MAX_HISTORY_MESSAGES = 10
 CHAT_TTL_SECONDS = 30 * 24 * 3600
 
 # Gemini
-GEMINI_MODEL = "gemini-3.5-flash-lite"
+GEMINI_MODEL = os.getenv("GEMINI_LLM")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 GEMINI_LLM = os.getenv("GEMINI_LLM")
 GEMINI_EMBEDDING = os.getenv("GEMINI_EMBEDDING")
@@ -45,10 +45,10 @@ def run(model, inputs, api_key=None):
     return response.json()
 
 def generate_answer(messages, api_key=None):
-    return run(LLM_MODEL, {"messages": messages}, api_key)
+    return run(cloudflare_LLM_MODEL, {"messages": messages}, api_key)
 
 def generate_embeddings(texts, api_key=None):
-    return run(EMBED_MODEL, {"text": texts}, api_key)
+    return run(cloudflare_EMBED_MODEL, {"text": texts}, api_key)
 
 from langchain_core.embeddings import Embeddings
 
@@ -88,11 +88,12 @@ class CloudflareEmbeddings(Embeddings):
 # from langchain_ollama import ChatOllama
 from openai import OpenAI
 from ragas.llms import llm_factory
-from ragas.embeddings import HuggingFaceEmbeddings
+# from ragas.embeddings import HuggingFaceEmbeddings
 
 # Offline RAGAS evaluation
 ST_LLM_PROVIDER = "ollama"
-ST_LLM_MODEL = "qwen2.5:3b"
+# ST_LLM_MODEL = "qwen2.5:3b"
+ST_LLM_MODEL = "qwen2.5-3b-8k"   # try a 7B variant built the same way if it fits your hardware
 OLLAMA_BASE_URL = "http://localhost:11434/v1"
 # ST_LLM = ChatOllama( model=ST_LLM_MODEL, base_url=OLLAMA_BASE_URL, temperature=0)
 
@@ -107,6 +108,9 @@ ST_EMBEDDING_MODEL = ("sentence-transformers/multi-qa-MiniLM-L6-cos-v1")
 
 # LangchainEmbeddingsWrapper expects a LangChain-compatible embeddings object. A raw SentenceTransformer instance does not directly implement that interface.
 # For this particular RAGAS script, use HuggingFaceEmbeddings, which uses Sentence Transformers underneath.
-# from langchain_huggingface import HuggingFaceEmbeddings
-ST_EMBEDDING = HuggingFaceEmbeddings(model=ST_EMBEDDING_MODEL, device="cpu")
-
+from langchain_huggingface import HuggingFaceEmbeddings
+# ST_EMBEDDING = HuggingFaceEmbeddings(model=ST_EMBEDDING_MODEL, device="cpu")
+ST_EMBEDDING = HuggingFaceEmbeddings(
+    model_name=ST_EMBEDDING_MODEL,
+    model_kwargs={"device": "cpu"}
+)

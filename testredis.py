@@ -1,8 +1,8 @@
 #run this file to check redic connection
 import os
 import redis
-from dotenv import load_dotenv
-load_dotenv()
+from dotenv import load_dotenv(override=True) 
+load_dotenv(override=True)
 
 r = redis.Redis(
     host=os.getenv("REDIS_HOST"),

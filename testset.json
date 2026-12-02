@@ -1,0 +1,218 @@
+{
+  "https://www.geeksforgeeks.org/interview-experiences/amazon-interview-questions/": [
+    {
+      "question": "What is the primary function of a HashMap?",
+      "reference": "It stores key-value pairs and gives average O(1) time complexity for insertion, deletion, and retrieval.",
+      "evidence": [
+        "HashMap is a data structure that stores key-value pairs and provides average O(1) time complexity for insertion, deletion, and retrieval."
+      ]
+    },
+    {
+      "question": "How does abstraction hide implementation details in OOP?",
+      "reference": "It uses abstract classes and interfaces.",
+      "evidence": [
+        "Achieved using abstract classes and interfaces."
+      ]
+    },
+    {
+      "question": "What are three common use cases for recursion?",
+      "reference": "Tree and graph traversals, backtracking problems, and divide and conquer algorithms.",
+      "evidence": [
+        "Common Use Cases:\nTree and graph traversals.\nBacktracking problems such as N-Queens and Sudoku.\nDivide and conquer algorithms like Merge Sort and Quick Sort."
+      ]
+    },
+    {
+      "question": "Which algorithm is most efficient for detecting a cycle in a linked list?",
+      "reference": "Floyd's Cycle Detection Algorithm (Tortoise and Hare Algorithm).",
+      "evidence": [
+        "The most efficient way to detect a cycle is Floyd's Cycle Detection Algorithm (Tortoise and Hare Algorithm)."
+      ]
+    },
+    {
+      "question": "How is compile-time polymorphism achieved?",
+      "reference": "Through function or operator overloading.",
+      "evidence": [
+        "Compile-time Polymorphism:\nAchieved through function or operator overloading."
+      ]
+    },
+    {
+      "question": "What data structures are used to implement BFS and DFS respectively?",
+      "reference": "BFS uses a Queue, while DFS uses a Stack or Recursion.",
+      "evidence": [
+        "Data Structure\nQueue\nStack / Recursion"
+      ]
+    },
+    {
+      "question": "What are the two main types of scaling mentioned in system design?",
+      "reference": "Horizontal scaling and vertical scaling.",
+      "evidence": [
+        "It can be achieved by adding more resources (horizontal scaling) or by upgrading existing resources (vertical scaling)."
+      ]
+    },
+    {
+      "question": "What three properties are part of the CAP Theorem?",
+      "reference": "Consistency (C), Availability (A), and Partition Tolerance (P).",
+      "evidence": [
+        "Consistency (C), Availability (A), and Partition Tolerance (P)."
+      ]
+    },
+    {
+      "question": "What data structures can be combined to implement an LRU Cache efficiently?",
+      "reference": "A Hash Map and a Doubly Linked List.",
+      "evidence": [
+        "It can be efficiently implemented using a Hash Map and a Doubly Linked List."
+      ]
+    },
+    {
+      "question": "When should Dynamic Programming be used according to its criteria?",
+      "reference": "When the problem has overlapping subproblems, exhibits optimal substructure, and solves the same subproblems multiple times.",
+      "evidence": [
+        "The problem has overlapping subproblems.\nIt exhibits optimal substructure.\nThe same subproblems are solved multiple times."
+      ]
+    }
+  ],
+  "https://testingurl.dev/ai/corpus/articles/1": [
+    {
+      "question": "What is photosynthesis?",
+      "reference": "Photosynthesis is the process plants use to convert sunlight into chemical energy.",
+      "evidence": [
+        "Photosynthesis is the process plants use to convert sunlight into chemical energy."
+      ]
+    },
+    {
+      "question": "Which substance in a plant's leaves absorbs light during photosynthesis?",
+      "reference": "Chlorophyll",
+      "evidence": [
+        "Chlorophyll in a plant's leaves absorbs light and uses it to combine carbon dioxide and water into glucose, releasing oxygen as a byproduct."
+      ]
+    },
+    {
+      "question": "What two substances are combined with the help of absorbed light to create glucose?",
+      "reference": "Carbon dioxide and water",
+      "evidence": [
+        "Chlorophyll in a plant's leaves absorbs light and uses it to combine carbon dioxide and water into glucose, releasing oxygen as a byproduct."
+      ]
+    },
+    {
+      "question": "What is produced as a byproduct when plants create glucose?",
+      "reference": "Oxygen",
+      "evidence": [
+        "Chlorophyll in a plant's leaves absorbs light and uses it to combine carbon dioxide and water into glucose, releasing oxygen as a byproduct."
+      ]
+    },
+    {
+      "question": "What is the primary purpose of glucose for the plant itself?",
+      "reference": "It fuels the plant's growth.",
+      "evidence": [
+        "This glucose fuels the plant's growth and is the ultimate energy source for nearly every food chain on Earth."
+      ]
+    },
+    {
+      "question": "What role does glucose play in nearly every food chain on Earth?",
+      "reference": "It is the ultimate energy source.",
+      "evidence": [
+        "This glucose fuels the plant's growth and is the ultimate energy source for nearly every food chain on Earth."
+      ]
+    },
+    {
+      "question": "What website or platform hosts the photosynthesis test page?",
+      "reference": "TestingURL.dev",
+      "evidence": [
+        "Photosynthesis · TestingURL.dev"
+      ]
+    },
+    {
+      "question": "What is TestingURL.dev described as?",
+      "reference": "A sandbox for scraping and HTTP-tooling.",
+      "evidence": [
+        "A sandbox for scraping and HTTP-tooling."
+      ]
+    },
+    {
+      "question": "Which company built TestingURL.dev?",
+      "reference": "Geekflare",
+      "evidence": [
+        "© 2026 Geekflare · Built with"
+      ]
+    },
+    {
+      "question": "In which city was TestingURL.dev built?",
+      "reference": "London",
+      "evidence": [
+        "in London by"
+      ]
+    }
+  ],
+  "https://testingurl.dev/ai/corpus/articles/2": [
+    {
+      "question": "What process does the water cycle describe?",
+      "reference": "It describes how water moves between the ocean, atmosphere, and land.",
+      "evidence": [
+        "The water cycle describes how water moves between the ocean, atmosphere, and land."
+      ]
+    },
+    {
+      "question": "What celestial body heats water in oceans and lakes?",
+      "reference": "The sun",
+      "evidence": [
+        "The sun heats water in oceans and lakes, causing it to evaporate into vapor that rises and cools into clouds through condensation."
+      ]
+    },
+    {
+      "question": "What happens to water after the sun heats it in oceans and lakes?",
+      "reference": "It evaporates into vapor that rises and cools into clouds through condensation.",
+      "evidence": [
+        "The sun heats water in oceans and lakes, causing it to evaporate into vapor that rises and cools into clouds through condensation."
+      ]
+    },
+    {
+      "question": "How do clouds form in the water cycle?",
+      "reference": "Water evaporates into vapor that rises and cools into clouds through condensation.",
+      "evidence": [
+        "The sun heats water in oceans and lakes, causing it to evaporate into vapor that rises and cools into clouds through condensation."
+      ]
+    },
+    {
+      "question": "In what form does water eventually fall back down to Earth?",
+      "reference": "Precipitation",
+      "evidence": [
+        "Eventually the water falls back to Earth as precipitation, replenishing rivers, groundwater, and oceans before the cycle repeats."
+      ]
+    },
+    {
+      "question": "What bodies of water and underground sources are replenished when precipitation falls?",
+      "reference": "Rivers, groundwater, and oceans",
+      "evidence": [
+        "Eventually the water falls back to Earth as precipitation, replenishing rivers, groundwater, and oceans before the cycle repeats."
+      ]
+    },
+    {
+      "question": "What is the purpose of TestingURL.dev according to the footer?",
+      "reference": "It is a sandbox for scraping and HTTP-tooling.",
+      "evidence": [
+        "A sandbox for scraping and HTTP-tooling."
+      ]
+    },
+    {
+      "question": "In which city was the platform built?",
+      "reference": "London",
+      "evidence": [
+        "© 2026 Geekflare · Built with\nin London by\nGeekflare"
+      ]
+    },
+    {
+      "question": "Which company owns or built the platform in 2026?",
+      "reference": "Geekflare",
+      "evidence": [
+        "© 2026 Geekflare · Built with\nin London by\nGeekflare"
+      ]
+    },
+    {
+      "question": "What specific type of testing besides AI & LLM is mentioned in the navigation menu?",
+      "reference": "Web Scraping, HTTP & Networking, Mock Data, and Generators",
+      "evidence": [
+        "Web Scraping\nHTTP & Networking\nMock Data\nGenerators"
+      ]
+    }
+  ]
+}

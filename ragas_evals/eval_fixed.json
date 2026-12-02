@@ -1,0 +1,194 @@
+{
+    "https://www.geeksforgeeks.org/interview-experiences/amazon-interview-questions/": {
+        "num_chunks": 15,
+        "num_questions": 10,
+        "metrics": {
+            "n": 10,
+            "chunk_coverage": 1.0,
+            "hit@1": 0.5,
+            "hit@4": 1.0,
+            "hit@8": 1.0,
+            "mrr": 0.733
+        },
+        "questions": [
+            {
+                "question": "What is the primary function of a HashMap?",
+                "rank": 2,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "How does abstraction hide implementation details in OOP?",
+                "rank": 2,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What are three common use cases for recursion?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "Which algorithm is most efficient for detecting a cycle in a linked list?",
+                "rank": 3,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "How is compile-time polymorphism achieved?",
+                "rank": 2,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What data structures are used to implement BFS and DFS respectively?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What are the two main types of scaling mentioned in system design?",
+                "rank": 2,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What three properties are part of the CAP Theorem?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What data structures can be combined to implement an LRU Cache efficiently?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "When should Dynamic Programming be used according to its criteria?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            }
+        ]
+    },
+    "https://testingurl.dev/ai/corpus/articles/1": {
+        "num_chunks": 1,
+        "num_questions": 10,
+        "metrics": {
+            "n": 10,
+            "chunk_coverage": 1.0,
+            "hit@1": 1.0,
+            "hit@4": 1.0,
+            "hit@8": 1.0,
+            "mrr": 1.0
+        },
+        "questions": [
+            {
+                "question": "What is photosynthesis?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "Which substance in a plant's leaves absorbs light during photosynthesis?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What two substances are combined with the help of absorbed light to create glucose?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What is produced as a byproduct when plants create glucose?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What is the primary purpose of glucose for the plant itself?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What role does glucose play in nearly every food chain on Earth?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What website or platform hosts the photosynthesis test page?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What is TestingURL.dev described as?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "Which company built TestingURL.dev?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "In which city was TestingURL.dev built?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            }
+        ]
+    },
+    "https://testingurl.dev/ai/corpus/articles/2": {
+        "num_chunks": 1,
+        "num_questions": 10,
+        "metrics": {
+            "n": 10,
+            "chunk_coverage": 1.0,
+            "hit@1": 1.0,
+            "hit@4": 1.0,
+            "hit@8": 1.0,
+            "mrr": 1.0
+        },
+        "questions": [
+            {
+                "question": "What process does the water cycle describe?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What celestial body heats water in oceans and lakes?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What happens to water after the sun heats it in oceans and lakes?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "How do clouds form in the water cycle?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "In what form does water eventually fall back down to Earth?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What bodies of water and underground sources are replenished when precipitation falls?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What is the purpose of TestingURL.dev according to the footer?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "In which city was the platform built?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "Which company owns or built the platform in 2026?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            },
+            {
+                "question": "What specific type of testing besides AI & LLM is mentioned in the navigation menu?",
+                "rank": 1,
+                "evidence_in_a_chunk": true
+            }
+        ]
+    }
+}
