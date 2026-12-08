@@ -8,6 +8,7 @@
 ![Langchain](https://img.shields.io/badge/langchain-white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+Try it out : 
 -----
 
 
