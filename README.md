@@ -306,7 +306,7 @@ uvicorn main:app --reload
 The API is then available locally at:
 
 ```text
-http://127.0.0.1:8000
+https://helium-6cnm.onrender.com
 ```
 
 The root endpoint can be used for a basic startup check. Interactive API documentation is available at `/docs` while the development server is running.

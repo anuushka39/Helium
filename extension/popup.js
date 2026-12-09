@@ -190,7 +190,7 @@ async function savePagePermission(url) {
 // ==========================================
 //verifyApiKey(), askBackend(), loadConversation(), deleteConversation()
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://helium-6cnm.onrender.com";
 
 // Verify the user's Gemini API key-- Calls FastAPI's /verify-key.
 async function verifyApiKey(apiKey) {

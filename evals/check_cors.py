@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--base-url", default="http://127.0.0.1:8000")
+ap.add_argument("--base-url", default="https://helium-6cnm.onrender.com")
 ap.add_argument("--extension-id", default=os.getenv("EXTENSION_ID"))
 args = ap.parse_args()
 

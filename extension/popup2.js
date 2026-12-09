@@ -80,7 +80,7 @@ async function loadConversation() {
     messages.innerHTML = "";
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/history?url=" + encodeURIComponent(pageUrl)
+            "https://helium-6cnm.onrender.com/history?url=" + encodeURIComponent(pageUrl)
         );
         if (!response.ok) return;
         const data = await response.json();
@@ -163,7 +163,7 @@ document.getElementById("saveKey").addEventListener("click", async () => {
     status.textContent = "Verifying API key...";
 
     try {
-        const response = await fetch("http://127.0.0.1:8000/verify-key", {
+        const response = await fetch("https://helium-6cnm.onrender.com/verify-key", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -217,7 +217,7 @@ async function askQuestion() {
     try {
         typingIndicator.style.display = "flex";
         const pageContent = await extractPageContent();
-        const response = await fetch("http://127.0.0.1:8000/ask", {
+        const response = await fetch("https://helium-6cnm.onrender.com/ask", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -326,7 +326,7 @@ document.getElementById("newChat").addEventListener("click", async () => {
     // Forget the saved conversation for this page
     try {
         await fetch(
-            "http://127.0.0.1:8000/history?url=" + encodeURIComponent(pageUrl),
+            "https://helium-6cnm.onrender.com/history?url=" + encodeURIComponent(pageUrl),
             { method: "DELETE" }
         );
     } catch (error) {
@@ -355,7 +355,7 @@ document.getElementById("confirmDelete").addEventListener("click", async () => {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/history?url=" + encodeURIComponent(pageUrl),
+            "https://helium-6cnm.onrender.com/history?url=" + encodeURIComponent(pageUrl),
             { method: "DELETE" }
         );
 

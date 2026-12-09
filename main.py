@@ -9,7 +9,7 @@ from app.routers import chat, auth
 app = FastAPI(title="Helium API")
 
 # FIX: was allow_origins=["*"], which let ANY website read /history (decrypted chats)
-# from http://127.0.0.1:8000 in the user's browser.
+# from https://helium-6cnm.onrender.com in the user's browser.
 # Set EXTENSION_ID in .env (chrome://extensions -> Helium -> ID) to allow only your
 # extension. If it is unset, any chrome-extension:// origin is allowed (dev fallback);
 # normal websites are never allowed.
