@@ -226,6 +226,20 @@ Last question: {question}"""
     return rewritten or question
 
 def final_answer(question, context, rag_answer, llm, history="(none)"):
+    # NEW: Skip evaluation if RAG couldn't find an answer.
+    if not rag_answer or "i don't know" in rag_answer.lower():
+
+        general_prompt = f"""
+        Answer the following question accurately and comprehensively
+        using your own knowledge.
+        Conversation so far (use it to understand follow-up questions):
+        {history}
+        User Question: {question}
+        The webpage context was insufficient, so you may use your
+        general knowledge. Do not invent facts.
+        """
+        response = llm.invoke(general_prompt)
+        return extract_answer(response), True
     evaluation_prompt = f"""You are checking an answer that was written from webpage excerpts.
 Conversation so far: {history}
 User question: {question}
