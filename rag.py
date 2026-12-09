@@ -38,7 +38,7 @@ def load_pages(urls):
     docs = loader.load()
     for doc in docs:
         doc.page_content = keep_article_only(doc.page_content)
-        print(f"Loaded {doc.metadata.get('source')} -> {len(doc.page_content)} characters")
+        # print(f"Loaded {doc.metadata.get('source')} -> {len(doc.page_content)} characters")
     return docs
 
 # 2) SPLIT---------------------------------------------------------
@@ -76,10 +76,10 @@ def split_pages(docs):
         sections = split_numbered_sections(doc.page_content) if CHUNK_MODE == "sections" else [doc.page_content]
         if len(sections) < 3:
             why = "HELIUM_CHUNK_MODE=fixed" if CHUNK_MODE != "sections" else "no numbered sections found"
-            print(f"Chunking: fixed-size splitter ({why})")
+            # print(f"Chunking: fixed-size splitter ({why})")
             chunks.extend(fixed.split_documents([doc]))
             continue
-        print(f"Chunking: {len(sections)} sections split at numbered headings")
+        # print(f"Chunking: {len(sections)} sections split at numbered headings")
         for section in sections:
             heading = section.split("\n", 1)[0]
             pieces = [section] if len(section) <= MAX_SECTION_CHARS else long_section.split_text(section)
@@ -89,7 +89,7 @@ def split_pages(docs):
                     chunks.append(Document(page_content=text, metadata=dict(doc.metadata)))
     if not chunks:
         raise ValueError("No content extracted from the webpages!")
-    print("Total chunks:", len(chunks))
+    # print("Total chunks:", len(chunks))
     return chunks
 
 # 3) EMBED + 4) STORE----------------------------------------
@@ -160,15 +160,15 @@ def ask(question, retriever, llm, history="(none)", search_query=None):
     # Retrieval uses the standalone version of the question (if there is one);
     # the prompt below still gets the original question and the chat history.
     docs = retriever.invoke(search_query or question)
-    print("\n--- RETRIEVED CONTEXT ---")
+    # print("\n--- RETRIEVED CONTEXT ---")
     for i, doc in enumerate(docs, 1):
         preview = doc.page_content[:200].replace("\n", " ")
-        print(f"Chunk {i} [{doc.metadata.get('source')}]: {preview}...")
+        # print(f"Chunk {i} [{doc.metadata.get('source')}]: {preview}...")
     context = "\n\n---\n\n".join(
         f"[Source: {doc.metadata.get('source')}]\n{doc.page_content}" for doc in docs
     )
 
-    print("\n--- CALLING MODEL ---")
+    # print("\n--- CALLING MODEL ---")
     response = None
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
@@ -184,15 +184,15 @@ def ask(question, retriever, llm, history="(none)", search_query=None):
             time.sleep(5 * attempt)
 
     # Debug info: remove once answers look right.
-    print("finish_reason:", response.response_metadata.get("finish_reason"))
-    print("usage:", response.usage_metadata)
+    # print("finish_reason:", response.response_metadata.get("finish_reason"))
+    # print("usage:", response.usage_metadata)
 
     if response.response_metadata.get("finish_reason") == "MAX_TOKENS":
         print("Warning: the answer was cut off. Raise max_output_tokens.")
     if not response.text.strip():
         print("Empty text. Raw content was:", repr(response.content)[:500])
 
-    print("\n--- ANSWER ---")
+    # print("\n--- ANSWER ---")
     return response.text, docs  # docs are returned so the API can show them as sources
 
 def extract_answer(response):
@@ -222,7 +222,7 @@ Last question: {question}"""
     except Exception as e:  # if the rewrite fails, just search with the original question
         print("Rewrite failed, using original question:", e)
         return question
-    print("Search query:", rewritten or question)
+    # print("Search query:", rewritten or question)
     return rewritten or question
 
 def final_answer(question, context, rag_answer, llm, history="(none)"):
