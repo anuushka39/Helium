@@ -9,6 +9,26 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 Try it out :
+**Microsoft Edge Add-ons:** Coming soon! Submission under review.
+
+Manual Installation (Available Now)
+
+**[⬇️ Download Helium for Microsoft Edge](../../releases/latest)**
+
+#### Installation Steps
+
+1. Download the latest `Helium.zip` package.
+2. Extract the ZIP file.
+3. Open `edge://extensions/` in Microsoft Edge.
+4. Enable **Developer mode**.
+5. Click **Load unpacked**.
+6. Select the extracted Helium folder containing `manifest.json`.
+
+That's it! Helium is ready to use.
+
+Backend Status : Helium's backend is hosted on Render.
+
+API Key : You'll need your own Gemini API key to use the extension.
 
 -----
 
