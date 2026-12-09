@@ -33,7 +33,7 @@ from ragas.metrics.collections import AnswerRelevancy, ContextPrecision, Context
 from app.core.config import (ST_LLM, ST_EMBEDDING, ST_LLM_PROVIDER, ST_LLM_MODEL,
                              ST_EMBEDDING_PROVIDER, ST_EMBEDDING_MODEL)
 
-load_dotenv(override=True)
+load_dotenv(override=False)
 # uncomment this if quota reset
 RAG_ENV = ["CLOUDFLARE_API_TOKEN", "CLOUDFLARE_ACCOUNT_ID", "LLM_PROVIDER", "EMBED_PROVIDER",
            "CLOUDFLARE_LLM_MODEL", "CLOUDFLARE_EMBED_MODEL"]

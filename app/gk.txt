@@ -168,12 +168,12 @@ import redis
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from google import genai
-from dotenv import load_dotenv(override=True) 
+from dotenv import load_dotenv 
 from fastapi.middleware.cors import CORSMiddleware
 from cryptography.fernet import Fernet, InvalidToken
 from rag import answer_from_page
 
-load_dotenv(override=True)
+load_dotenv(override=False)
 
 app = FastAPI(title="Helium API")
 

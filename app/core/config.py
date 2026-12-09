@@ -2,7 +2,7 @@ import os
 import requests
 from dotenv import load_dotenv 
 
-load_dotenv(override=True) 
+load_dotenv(override=False) 
 
 # Redis configuration
 REDIS_HOST = os.getenv("REDIS_HOST")
@@ -27,7 +27,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 GEMINI_LLM = os.getenv("GEMINI_LLM")
 GEMINI_EMBEDDING = os.getenv("GEMINI_EMBEDDING")
 from google import genai
-client = genai.Client(api_key=GEMINI_API_KEY)
+# client = genai.Client(api_key=GEMINI_API_KEY)
 # evaluator_llm = llm_factory( GEMINI_LLM, provider="google", client=client)
 # evaluator_embeddings = GoogleEmbeddings(client=client, model=GEMINI_EMBEDDING)
 

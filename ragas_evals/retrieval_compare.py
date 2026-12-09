@@ -7,7 +7,7 @@ import os
 from app.core import config
 from dotenv import load_dotenv
 from langchain_core.documents import Document
-load_dotenv(override=True) 
+load_dotenv(override=False) 
 
 from eval_rag import retrieval_check, summarize_retrieval  # loads the local embedding model (a few seconds)
 

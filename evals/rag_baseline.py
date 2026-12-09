@@ -19,7 +19,7 @@ from app.core.config import (
     run
 )
 
-load_dotenv(override=True) 
+load_dotenv(override=False) 
 
 # 1 load ---------------------------------------------------------------- 
 def keep_article_only(text):
